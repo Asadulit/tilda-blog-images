@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "historical_usage_complete": false,
+  "note": "Historical article and scheduled-post visual audit is incomplete. Do not assume catalog concepts are unused; generate a new distinct concept until reconciled.",
+  "uses": []
+}
