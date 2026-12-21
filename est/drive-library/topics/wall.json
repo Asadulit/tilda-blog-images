@@ -1,0 +1,62 @@
+{
+ "topic": "LED wall rental for reception, presentations and backdrops",
+ "rules": "Visual shortlist only. Review selected source, rights, crop and any audio before use. Never infer client, specifications or outdoor availability. Rotate scene groups. Skip duplicates. Check concept-usage.json including historical gaps, never reuse a concept or its variants. Two oversized videos excluded.",
+ "columns": [
+  "id",
+  "placement",
+  "class",
+  "scene_group",
+  "scene",
+  "path"
+ ],
+ "items": [
+  [
+   "I053",
+   "body",
+   "concept",
+   "I053",
+   "Blue screen behind white reception desk",
+   "est/drive-library/concept-library/1wUACaDueNH5z3n8uIyRoeIRO9rSIAYIF-rectangle-2540.jpg"
+  ],
+  [
+   "I054",
+   "body",
+   "concept",
+   "I054",
+   "Blue starburst wall at ballroom station",
+   "est/drive-library/concept-library/1ujWlYiTdJTKAPFtGIw2Le2dJFC-OrDch-image-71202.jpg"
+  ],
+  [
+   "I055",
+   "body",
+   "concept",
+   "I055",
+   "Mountain landscape backdrop behind counter",
+   "est/drive-library/concept-library/1KXvaP5yMWMxgKUjanGWNI99TVZLR-2Mp-rectangle-2440.jpg"
+  ],
+  [
+   "I056",
+   "body",
+   "concept",
+   "I056",
+   "Tropical wall behind illuminated reception stand",
+   "est/drive-library/concept-library/1vf-S4UmYm-q8YDYGKNj6BxrmSWP2eXIB-image-703.jpg"
+  ],
+  [
+   "I057",
+   "body",
+   "concept",
+   "I057",
+   "Presenter beside angled blue corner display",
+   "est/drive-library/concept-library/1vL2q8_4YyPlDAYdRuX3AAfOzmPrKD7v1-rectangle-2403.jpg"
+  ],
+  [
+   "I081",
+   "body",
+   "concept",
+   "I081",
+   "Presenter next to wall viewed from side",
+   "est/drive-library/concept-library/1-NyQcigp_ighZhq80iMOcf_DEvZ3HIlE-image-558.jpg"
+  ]
+ ]
+}

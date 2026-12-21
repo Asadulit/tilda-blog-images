@@ -1,5 +1,5 @@
 {
-  "note": "File inventory only. Content, reuse suitability and source classification require visual review. Concept renderings must not be reused across articles.",
+  "note": "Visual shortlist only. Review selected source, rights, crop and any audio before use. Never infer client, specifications or outdoor availability. Rotate scene groups. Skip duplicates. Check concept-usage.json including historical gaps, never reuse a concept or its variants. Two oversized videos excluded.",
   "assets": [
     {
       "name": "LA28_Olympics_Setup_.jpeg",
@@ -8,11 +8,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-10-28T20:35:59.474Z",
       "path": "est/drive-library/past-events/1LdzuFX-3p_E5uFD4S6wRJE-07aPyfhYO-la28_olympics_setup_.jpeg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Conference stage sightlines and presenter cues",
       "category": "past-events",
       "sha256": "0ad951057e57dcb25f045427cb02baa450ea540cafb4498fb66bd3c3d8510085",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I001",
+      "scene": "Blue ballroom with side screens and central sphere before seating fills",
+      "topic": "keynote",
+      "placement": "body",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "I001",
+      "dimensions": [
+        1280,
+        591
+      ]
     },
     {
       "name": "LIV_Nightclub_Christmas Party_1.jpg",
@@ -21,11 +32,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-06-22T22:26:20.069Z",
       "path": "est/drive-library/past-events/1Hc_OKdDNJ76N3yUfVBm1Mz8qTlrZ4Hmu-liv_nightclub_christmas-party_1.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Holiday gala staging and coordinated LED walls",
       "category": "past-events",
       "sha256": "c190cc7e04981ce478d1ff9db01a770e914fc78034c4d8b4f3f801cb8e6b25b6",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I002",
+      "scene": "Dark club with red stage graphics and twin spheres",
+      "topic": "holiday",
+      "placement": "body",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "I002",
+      "dimensions": [
+        4000,
+        1848
+      ]
     },
     {
       "name": "Copy of equifax-ews-2026-day2-58.jpg",
@@ -34,11 +56,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-04-14T19:55:37.820Z",
       "path": "est/drive-library/past-events/1G1SjFRoDKKZK8amA-r-aNh7S5uDVa-mb-copy-of-equifax-ews-2026-day2-58.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Conference stage sightlines and presenter cues",
       "category": "past-events",
       "sha256": "a46ea701c855ae27147ee4e9f65bc05911b504ea3123b9dc176219145e1fe589",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I003",
+      "scene": "Team portrait around a white logo sphere",
+      "topic": "keynote",
+      "placement": "body",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "I003",
+      "dimensions": [
+        800,
+        534
+      ]
     },
     {
       "name": "Copy of equifax-ews-2026-day1-95.jpg",
@@ -47,11 +80,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-04-14T19:55:07.878Z",
       "path": "est/drive-library/past-events/1JwNgielhUQA-l_ThWchG0Rb8StM84JZX-copy-of-equifax-ews-2026-day1-95.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Conference stage sightlines and presenter cues",
       "category": "past-events",
       "sha256": "a0900baeeafb99006bad60644909190c97cb06510d73a422f07ac65e4ab52fd4",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I004",
+      "scene": "Two presenters flank sphere with grid graphics",
+      "topic": "keynote",
+      "placement": "hero/body",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "I004",
+      "dimensions": [
+        8031,
+        5357
+      ]
     },
     {
       "name": "Copy of 7C10AB61-AFC7-447B-BD98-A92046192DD6.heic",
@@ -60,11 +104,22 @@
       "mime_type": "image/heif",
       "modified_time": "2026-04-14T19:53:47.342Z",
       "path": "est/drive-library/past-events/1L5GAuuAHcbYk3LmJPbYhOJ24fC48b-sZ-copy-of-7c10ab61-afc7-447b-bd98-a92046192dd6.heic",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Live AV production, lighting and camera positions",
       "category": "past-events",
       "sha256": "3714686026eb164568b50a0171994441fdab44a4d4fd6f453fd31c426d9c998b",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I005",
+      "scene": "Stage truss and amber beams above a red screen",
+      "topic": "production",
+      "placement": "body",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "I005",
+      "dimensions": [
+        4032,
+        3024
+      ]
     },
     {
       "name": "Copy of equifax-ews-2026-day2-4.jpg",
@@ -73,11 +128,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-04-14T19:53:08.107Z",
       "path": "est/drive-library/past-events/1cLs3aCwqtwqHUiUrzvApcYYBqcFScBON-copy-of-equifax-ews-2026-day2-4.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Live AV production, lighting and camera positions",
       "category": "past-events",
       "sha256": "8492f56856189e2ac0d0d5c984927f26609d3b55f8967c01f4eedda0c914e6cb",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I006",
+      "scene": "Vertical view of spotlight beams and screens",
+      "topic": "production",
+      "placement": "body",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "I006",
+      "dimensions": [
+        4197,
+        6292
+      ]
     },
     {
       "name": "1.png",
@@ -86,11 +152,22 @@
       "mime_type": "image/png",
       "modified_time": "2026-07-17T00:18:34.000Z",
       "path": "est/drive-library/unclassified/1VzG4EHgckENfeZIAm8eAUxqUAcPmeGqW-1.png",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Size comparison research only, verify approved spec PDF",
       "category": "unclassified",
       "sha256": "544f8a151e8b5fd4539c720d319fe62aaf757e114904209893cee6ff5e3fabf7",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I007",
+      "scene": "Three sizes graphic",
+      "topic": "specs",
+      "placement": "hold",
+      "source_class": "reference",
+      "reuse": "verify against current PDF, never source specs here",
+      "scene_group": "I007",
+      "dimensions": [
+        1755,
+        2194
+      ]
     },
     {
       "name": "2.png",
@@ -99,11 +176,22 @@
       "mime_type": "image/png",
       "modified_time": "2026-07-17T00:18:34.000Z",
       "path": "est/drive-library/unclassified/1DIabwhF_pybLKV21l0494-eqbTjAxeRW-2.png",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Size comparison research only, verify approved spec PDF",
       "category": "unclassified",
       "sha256": "3f154f2072780e31a7b9a92d1653302395a9e151b449a428823b0382435c6eb1",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I008",
+      "scene": "Four foot spec card",
+      "topic": "specs",
+      "placement": "hold",
+      "source_class": "reference",
+      "reuse": "verify against current PDF, never source specs here",
+      "scene_group": "I008",
+      "dimensions": [
+        1755,
+        2194
+      ]
     },
     {
       "name": "3.png",
@@ -112,11 +200,22 @@
       "mime_type": "image/png",
       "modified_time": "2026-07-17T00:18:34.000Z",
       "path": "est/drive-library/unclassified/1-6fDm4kINy_JqBhj7O_iur7PfVzyckRG-3.png",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Size comparison research only, verify approved spec PDF",
       "category": "unclassified",
       "sha256": "8f8b0bb59829e4a24107d17cb9319c311a69ce6fc6960f78a4a3e1eeccf7d508",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I009",
+      "scene": "Five foot spec card",
+      "topic": "specs",
+      "placement": "hold",
+      "source_class": "reference",
+      "reuse": "verify against current PDF, never source specs here",
+      "scene_group": "I009",
+      "dimensions": [
+        1755,
+        2194
+      ]
     },
     {
       "name": "4.png",
@@ -125,11 +224,22 @@
       "mime_type": "image/png",
       "modified_time": "2026-07-17T00:18:34.000Z",
       "path": "est/drive-library/unclassified/1H-1k266aAdK_1C32roM9FSCaKb_f8S6u-4.png",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Size comparison research only, verify approved spec PDF",
       "category": "unclassified",
       "sha256": "5da1b4ec1b5bdcf2b975e687d885cba42949435a35da2750a261800906210dc9",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I010",
+      "scene": "Nine foot spec card",
+      "topic": "specs",
+      "placement": "hold",
+      "source_class": "reference",
+      "reuse": "verify against current PDF, never source specs here",
+      "scene_group": "I010",
+      "dimensions": [
+        1755,
+        2194
+      ]
     },
     {
       "name": "20260831_150051.jpg",
@@ -138,11 +248,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-09-04T17:52:35.000Z",
       "path": "est/drive-library/past-events-opticon/1vH_y4a3Sbm9DlMn95cuUqNHkc9qOWAU9-20260831_150051.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Trade show traffic, viewing angles and booth placement",
       "category": "past-events-opticon",
       "sha256": "94c3eb6c440cb4b6414430ed9776a1e15a243cfb7b90c25d466fa200f10253b0",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I011",
+      "scene": "Red sphere seen down bright exhibit aisle",
+      "topic": "expo",
+      "placement": "body",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "I011",
+      "dimensions": [
+        1848,
+        4000
+      ]
     },
     {
       "name": "20260831_150049.jpg",
@@ -151,11 +272,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-09-04T17:52:22.000Z",
       "path": "est/drive-library/past-events-opticon/1liu4RPlZ8KKTF-a6L27p1OBU43eMv8da-20260831_150049.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Trade show traffic, viewing angles and booth placement",
       "category": "past-events-opticon",
       "sha256": "1d9177840f60d45c2a668b263fd15c920c832e0ac93f21d0e2179889421354e9",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I012",
+      "scene": "Dark logo sphere with visitors crossing",
+      "topic": "expo",
+      "placement": "body",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "I012",
+      "dimensions": [
+        1848,
+        4000
+      ]
     },
     {
       "name": "20260901_082428.jpg",
@@ -164,11 +296,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-09-04T17:51:57.000Z",
       "path": "est/drive-library/past-events-opticon/1A0_6ihbnLNPhaXJPSfsL1qp1uIoQR3zJ-20260901_082428.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Trade show traffic, viewing angles and booth placement",
       "category": "past-events-opticon",
       "sha256": "2303dd04e1de1ee8276787471b5d9783139c4bd2d25dfbc720fbe38dba11b579",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I013",
+      "scene": "Wide entrance with pale sphere and foot traffic",
+      "topic": "expo",
+      "placement": "hero/body",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "I013",
+      "dimensions": [
+        4000,
+        1848
+      ]
     },
     {
       "name": "photo_2026-11-04 18.40.17.jpeg",
@@ -177,11 +320,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-11-05T02:40:13.955Z",
       "path": "est/drive-library/real-sphere-photos/1JIOLYeH_C4p1C7ZVqv2_dGsZ_Rpus8Og-photo_2026-11-04-18.40.17.jpeg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Trade show traffic, viewing angles and booth placement",
       "category": "real-sphere-photos",
       "sha256": "8116c0e10750ba38e92cb52eb522dbc7f629e899b66d7ee83da49d0b69a8940f",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I014",
+      "scene": "Blue floor sphere against red booth wall",
+      "topic": "expo",
+      "placement": "body",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "I014",
+      "dimensions": [
+        720,
+        1280
+      ]
     },
     {
       "name": "photo_2026-11-04 18.39.42.jpeg",
@@ -190,11 +344,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-11-05T02:37:11.344Z",
       "path": "est/drive-library/real-sphere-photos/1NHfP85hVO3sFPzTPzQAEA26JEdw2_aHA-photo_2026-11-04-18.39.42.jpeg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Trade show traffic, viewing angles and booth placement",
       "category": "real-sphere-photos",
       "sha256": "104c59cb338c7d7da0d379b926005c74c257d2c79b4568a82a0f6b94bc890be7",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I015",
+      "scene": "Orange stand with circular sign and suspended display",
+      "topic": "expo",
+      "placement": "body",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "I015",
+      "dimensions": [
+        1280,
+        591
+      ]
     },
     {
       "name": "photo_2026-11-04 18.37.01.jpeg",
@@ -203,11 +368,23 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-11-05T02:37:00.386Z",
       "path": "est/drive-library/real-sphere-photos/1sltXIk8w-kAjzBdBhPw21_ckdPt_HhwL-photo_2026-11-04-18.37.01.jpeg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Trade show traffic, viewing angles and booth placement",
       "category": "real-sphere-photos",
       "sha256": "104c59cb338c7d7da0d379b926005c74c257d2c79b4568a82a0f6b94bc890be7",
-      "status": "downloaded"
+      "status": "downloaded",
+      "duplicate_of": "I015",
+      "media_id": "I016",
+      "scene": "Orange stand with circular sign and suspended display",
+      "topic": "expo",
+      "placement": "skip",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "I015",
+      "dimensions": [
+        1280,
+        591
+      ]
     },
     {
       "name": "photo_2026-11-04 18.36.56.jpeg",
@@ -216,11 +393,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-11-04T21:59:41.640Z",
       "path": "est/drive-library/real-sphere-photos/13VbEGIKWX5LQ36gHyzTmh_zm_iRhYiHe-photo_2026-11-04-18.36.56.jpeg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Trade show traffic, viewing angles and booth placement",
       "category": "real-sphere-photos",
       "sha256": "5d77dd13db4a7e1793e82ba8d5239a89cb52a7405056e1034e6a243a85ba30d4",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I017",
+      "scene": "Wide cross aisle approach to orange booth",
+      "topic": "expo",
+      "placement": "body",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "I015",
+      "dimensions": [
+        1280,
+        591
+      ]
     },
     {
       "name": "LA28_Olympics_Setup_.jpeg",
@@ -229,11 +417,23 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-10-28T20:35:59.474Z",
       "path": "est/drive-library/real-sphere-photos/1aGkXwwopML8XrLi7B_nLnrltUQcOHG2v-la28_olympics_setup_.jpeg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Conference stage sightlines and presenter cues",
       "category": "real-sphere-photos",
       "sha256": "0ad951057e57dcb25f045427cb02baa450ea540cafb4498fb66bd3c3d8510085",
-      "status": "downloaded"
+      "status": "downloaded",
+      "duplicate_of": "I001",
+      "media_id": "I018",
+      "scene": "Blue ballroom with side screens and central sphere before seating fills",
+      "topic": "keynote",
+      "placement": "skip",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "I001",
+      "dimensions": [
+        1280,
+        591
+      ]
     },
     {
       "name": "20260831_150051.jpg",
@@ -242,11 +442,23 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-09-04T17:52:35.000Z",
       "path": "est/drive-library/real-sphere-photos/1KWrLcBMVAwQKp78OwEmBplmXNSI7mUTj-20260831_150051.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Trade show traffic, viewing angles and booth placement",
       "category": "real-sphere-photos",
       "sha256": "94c3eb6c440cb4b6414430ed9776a1e15a243cfb7b90c25d466fa200f10253b0",
-      "status": "downloaded"
+      "status": "downloaded",
+      "duplicate_of": "I011",
+      "media_id": "I019",
+      "scene": "Red sphere seen down bright exhibit aisle",
+      "topic": "expo",
+      "placement": "skip",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "I011",
+      "dimensions": [
+        1848,
+        4000
+      ]
     },
     {
       "name": "20260831_150049.jpg",
@@ -255,11 +467,23 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-09-04T17:52:22.000Z",
       "path": "est/drive-library/real-sphere-photos/1S0DqcOKI26Z6L05VJdJ0dXCEYcwBJ4ta-20260831_150049.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Trade show traffic, viewing angles and booth placement",
       "category": "real-sphere-photos",
       "sha256": "1d9177840f60d45c2a668b263fd15c920c832e0ac93f21d0e2179889421354e9",
-      "status": "downloaded"
+      "status": "downloaded",
+      "duplicate_of": "I012",
+      "media_id": "I020",
+      "scene": "Dark logo sphere with visitors crossing",
+      "topic": "expo",
+      "placement": "skip",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "I012",
+      "dimensions": [
+        1848,
+        4000
+      ]
     },
     {
       "name": "20260901_082428.jpg",
@@ -268,11 +492,23 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-09-04T17:51:57.000Z",
       "path": "est/drive-library/real-sphere-photos/15icYkaua5nj2A-eg0ifRjQEwi9a9D6on-20260901_082428.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Trade show traffic, viewing angles and booth placement",
       "category": "real-sphere-photos",
       "sha256": "2303dd04e1de1ee8276787471b5d9783139c4bd2d25dfbc720fbe38dba11b579",
-      "status": "downloaded"
+      "status": "downloaded",
+      "duplicate_of": "I013",
+      "media_id": "I021",
+      "scene": "Wide entrance with pale sphere and foot traffic",
+      "topic": "expo",
+      "placement": "skip",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "I013",
+      "dimensions": [
+        4000,
+        1848
+      ]
     },
     {
       "name": "20251211_161406 (2).jpg",
@@ -281,11 +517,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-16T21:27:21.000Z",
       "path": "est/drive-library/real-sphere-photos/1hC9k6l43WRhAZqHe45fet6y-HoMvJPS1-20251211_161406-2-.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Holiday gala staging and coordinated LED walls",
       "category": "real-sphere-photos",
       "sha256": "82f04b8cf9cf04e636e047fd70c6b24acc2536ce1c4626939a6c041f12868edf",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I022",
+      "scene": "Twin spheres below red holiday LED wall",
+      "topic": "holiday",
+      "placement": "hero/body",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "I022",
+      "dimensions": [
+        4000,
+        1848
+      ]
     },
     {
       "name": "20251211_184707 (2).jpg",
@@ -294,11 +541,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-16T21:26:47.000Z",
       "path": "est/drive-library/real-sphere-photos/1hRCgjMHAaVz9vVv__NRuD8pmFgJoI4Xk-20251211_184707-2-.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Holiday gala staging and coordinated LED walls",
       "category": "real-sphere-photos",
       "sha256": "a6146aaba755cacf50b4ca0e21fbfaac097e17a965cb719d7399d032b2f099b0",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I023",
+      "scene": "Balcony angle on holiday stage and twin spheres",
+      "topic": "holiday",
+      "placement": "hero/body",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "I023",
+      "dimensions": [
+        4000,
+        1848
+      ]
     },
     {
       "name": "e5a879c3-88b0-44f5-91de-006de517b577 (1).jpg",
@@ -307,11 +565,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-16T21:24:49.000Z",
       "path": "est/drive-library/real-sphere-photos/1RC6N07KDAFz0LKMWMWwdjTuS2LfSTq0w-e5a879c3-88b0-44f5-91de-006de517b577-1-.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Sports activation graphics and paired displays, no outdoor rental claims",
       "category": "real-sphere-photos",
       "sha256": "d6f94df9f74d27f006c9e4c5f8df7d651f1ef0fc603a09af2ee3a6cffdf6ccef",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I024",
+      "scene": "Outdoor evening reception with guests and illuminated display",
+      "topic": "sports",
+      "placement": "hero/body",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "I024",
+      "dimensions": [
+        4000,
+        1848
+      ]
     },
     {
       "name": "8b3afb39-9fc7-4e7d-b305-0396b779eb45 (1).jpg",
@@ -320,11 +589,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-16T21:24:06.000Z",
       "path": "est/drive-library/real-sphere-photos/1w1F3Kd5yYgCpKtdhQhNgq7Q_r-G9tgVA-8b3afb39-9fc7-4e7d-b305-0396b779eb45-1-.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Sports activation graphics and paired displays, no outdoor rental claims",
       "category": "real-sphere-photos",
       "sha256": "8a288db9d9bf94b0c7b9ce7bc6c11357a12b2ee680bd6b6cb1b50f02c116533b",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I025",
+      "scene": "Daytime lawn with dark spheres before show",
+      "topic": "sports",
+      "placement": "hero/body",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "I025",
+      "dimensions": [
+        4000,
+        1848
+      ]
     },
     {
       "name": "4f0b273f-2c7e-4f50-a86e-6b9bfabdaac0.jpg",
@@ -333,11 +613,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-16T21:23:56.000Z",
       "path": "est/drive-library/real-sphere-photos/1k2SxOG02a1gYGTfIVLPxjq38i0EtiQ4V-4f0b273f-2c7e-4f50-a86e-6b9bfabdaac0.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Sports activation graphics and paired displays, no outdoor rental claims",
       "category": "real-sphere-photos",
       "sha256": "2f5ed44eba35df2eca79ef7bfe4489f1a5add7df9c5bd5a40bc73a597d7718aa",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I026",
+      "scene": "Two colorful ball displays frame reception walkway",
+      "topic": "sports",
+      "placement": "hero/body",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "I026",
+      "dimensions": [
+        4000,
+        1848
+      ]
     },
     {
       "name": "c5d45b3e-2dd0-4d33-b009-21d05494fbb5.jpg",
@@ -346,11 +637,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-16T21:23:30.000Z",
       "path": "est/drive-library/real-sphere-photos/1xrjr5HTkZX1vPWIwDcrfmJ-vTz8JdUDA-c5d45b3e-2dd0-4d33-b009-21d05494fbb5.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Sports activation graphics and paired displays, no outdoor rental claims",
       "category": "real-sphere-photos",
       "sha256": "2cfa24187fbc7ee83b01addd29b4d816afcd7b9e8dc2794eb8262d3955bd0dc1",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I027",
+      "scene": "Dusk crowd and distant ball display",
+      "topic": "sports",
+      "placement": "hero/body",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "I027",
+      "dimensions": [
+        4000,
+        1848
+      ]
     },
     {
       "name": "20260418_163409.jpg",
@@ -359,11 +661,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-16T21:19:10.000Z",
       "path": "est/drive-library/real-sphere-photos/1hh9Oe4wyX2Xd1hXRWZMPUcyj7fpIWS0Q-20260418_163409.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Branded booth content and LED sphere integration",
       "category": "real-sphere-photos",
       "sha256": "d38c1f49ec39650420e403eddc8efdc004b19cf622b7d12850a136d31e1611b8",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I028",
+      "scene": "Close view of multicolor sphere on red island",
+      "topic": "booth",
+      "placement": "body",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "I028",
+      "dimensions": [
+        2252,
+        4000
+      ]
     },
     {
       "name": "20260420_085647.jpg",
@@ -372,11 +685,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-16T21:14:40.000Z",
       "path": "est/drive-library/real-sphere-photos/1xlOgoDw3-A6QJgLhAmLeZ0YmMaZpOzxD-20260420_085647.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Branded booth content and LED sphere integration",
       "category": "real-sphere-photos",
       "sha256": "f1fd0072b343be08c47c538287a335a9c944fdc07f0ae32fc3c3cff25c2ee85c",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I029",
+      "scene": "Blue sphere under round overhead sign",
+      "topic": "booth",
+      "placement": "body",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "I028",
+      "dimensions": [
+        2252,
+        4000
+      ]
     },
     {
       "name": "20260420_085641.jpg",
@@ -385,11 +709,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-16T21:13:59.000Z",
       "path": "est/drive-library/real-sphere-photos/1UvPj4jQ6RTSdofdZixcEDmHhCxyzXq7c-20260420_085641.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Branded booth content and LED sphere integration",
       "category": "real-sphere-photos",
       "sha256": "387bcd2801f48441f3aebc5aa9c64b276b8b6b849e4906a800404b3e760c46c1",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I030",
+      "scene": "Red sphere under round overhead sign",
+      "topic": "booth",
+      "placement": "body",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "I028",
+      "dimensions": [
+        2252,
+        4000
+      ]
     },
     {
       "name": "20260420_084704.jpg",
@@ -398,11 +733,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-16T21:13:51.000Z",
       "path": "est/drive-library/real-sphere-photos/1NiutcTuZXUCc7ImynghKc5huY49aOP3L-20260420_084704.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Branded booth content and LED sphere integration",
       "category": "real-sphere-photos",
       "sha256": "91f7788c6327204c7a7687b3e4ae14b4d84ee67ba392beb00d3b16c6ef9816d6",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I031",
+      "scene": "Pink graphic on island display with visitors",
+      "topic": "booth",
+      "placement": "body",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "I028",
+      "dimensions": [
+        2252,
+        4000
+      ]
     },
     {
       "name": "7C10AB61-AFC7-447B-BD98-A92046192DD6.heic",
@@ -411,11 +757,23 @@
       "mime_type": "image/heif",
       "modified_time": "2026-07-16T21:13:05.000Z",
       "path": "est/drive-library/real-sphere-photos/1GaTYmS_6ZqDcJCo27C3bBIgt7tofPWnI-7c10ab61-afc7-447b-bd98-a92046192dd6.heic",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Live AV production, lighting and camera positions",
       "category": "real-sphere-photos",
       "sha256": "3714686026eb164568b50a0171994441fdab44a4d4fd6f453fd31c426d9c998b",
-      "status": "downloaded"
+      "status": "downloaded",
+      "duplicate_of": "I005",
+      "media_id": "I032",
+      "scene": "Stage truss and amber beams above a red screen",
+      "topic": "production",
+      "placement": "skip",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "I005",
+      "dimensions": [
+        4032,
+        3024
+      ]
     },
     {
       "name": "B456F1E0-627F-4A06-876F-8C7E1D20D8BC.heic",
@@ -424,11 +782,22 @@
       "mime_type": "image/heif",
       "modified_time": "2026-07-16T21:12:37.000Z",
       "path": "est/drive-library/real-sphere-photos/1XdG9kr5RJMefKOOJE1POf3IP0_-IMLIm-b456f1e0-627f-4a06-876f-8c7e1d20d8bc.heic",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Live AV production, lighting and camera positions",
       "category": "real-sphere-photos",
       "sha256": "dca1c3f9c6bd7603c3a8625097577b3f14c19736221c2324665c18f6fe0f0f9d",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I033",
+      "scene": "Audience angle on blue stage beams and red sphere",
+      "topic": "production",
+      "placement": "body",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "I033",
+      "dimensions": [
+        3024,
+        4032
+      ]
     },
     {
       "name": "equifax-ews-2026-day1-95.jpg",
@@ -437,11 +806,23 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-16T21:12:28.000Z",
       "path": "est/drive-library/real-sphere-photos/1p6-SE_fGpI-pujJVaLGWUeNwHXNFpVeZ-equifax-ews-2026-day1-95.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Conference stage sightlines and presenter cues",
       "category": "real-sphere-photos",
       "sha256": "a0900baeeafb99006bad60644909190c97cb06510d73a422f07ac65e4ab52fd4",
-      "status": "downloaded"
+      "status": "downloaded",
+      "duplicate_of": "I004",
+      "media_id": "I034",
+      "scene": "Two presenters flank sphere with grid graphics",
+      "topic": "keynote",
+      "placement": "skip",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "I004",
+      "dimensions": [
+        8031,
+        5357
+      ]
     },
     {
       "name": "equifax-ews-2026-day1-102.jpg",
@@ -450,11 +831,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-16T21:12:26.000Z",
       "path": "est/drive-library/real-sphere-photos/1moBAZVOTgmLAA-lRCwPlzgfyaEwy7hpi-equifax-ews-2026-day1-102.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Conference stage sightlines and presenter cues",
       "category": "real-sphere-photos",
       "sha256": "a494720cf08a1eebc83f5efff37fa069ec33d04bb0abcfa5738b222a46c784aa",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I035",
+      "scene": "Presenter points to text on black sphere",
+      "topic": "keynote",
+      "placement": "hero/body",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "I035",
+      "dimensions": [
+        7984,
+        5325
+      ]
     },
     {
       "name": "IMG_4199.jpg",
@@ -463,11 +855,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-06-11T22:21:58.000Z",
       "path": "est/drive-library/real-sphere-photos/1J1ENWhnY6PbGpEe9wlhy1uaQQVrCD09a-img_4199.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "LED sphere content mapping and display tests",
       "category": "real-sphere-photos",
       "sha256": "ceb3de8990f6fc739445aabccd673bd9231af0260e1a2d24e197ab96a7cac4a6",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I036",
+      "scene": "Globe and soccer graphics on multiple staged spheres",
+      "topic": "demo",
+      "placement": "body",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "I036",
+      "dimensions": [
+        1218,
+        700
+      ]
     },
     {
       "name": "IMG_4185.JPG",
@@ -476,11 +879,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-06-11T22:18:40.000Z",
       "path": "est/drive-library/real-sphere-photos/1tzEMxd0N3lWmFCxKk0v5r4l1bvHz0mqc-img_4185.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "LED sphere content mapping and display tests",
       "category": "real-sphere-photos",
       "sha256": "3f34746084ae4534102d9692b26353c1f1eac081580cbbcf0ca5357bb9f313a8",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I037",
+      "scene": "People beside multiple sports and globe displays",
+      "topic": "demo",
+      "placement": "body",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "I037",
+      "dimensions": [
+        1280,
+        960
+      ]
     },
     {
       "name": "IMG_4196.JPG",
@@ -489,11 +903,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-06-11T22:18:19.000Z",
       "path": "est/drive-library/real-sphere-photos/1_ziE93FGm0WbqKZHthbMdB6FA8zwhI_X-img_4196.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "LED sphere content mapping and display tests",
       "category": "real-sphere-photos",
       "sha256": "a181199501462d5007b6c0ef32347e233a875d0dfe74d2c2813a2a4553b3e7c1",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I038",
+      "scene": "Wide workshop line of sports displays",
+      "topic": "demo",
+      "placement": "body",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "I038",
+      "dimensions": [
+        1280,
+        960
+      ]
     },
     {
       "name": "Cosmic Gala with Alien-Themed Photo Booth.png",
@@ -502,11 +927,22 @@
       "mime_type": "image/png",
       "modified_time": "2026-11-03T22:30:01.108Z",
       "path": "est/drive-library/holiday-unverified/13TeFVxzcRuIXAQZUHOs33oH819bB2v2V-cosmic-gala-with-alien-themed-photo-booth.png",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Holiday gala staging and coordinated LED walls",
       "category": "holiday-unverified",
       "sha256": "077905233518eee689a2d227650feece8d971cd4d7ab6c12ce39764b3d0f5c9e",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I039",
+      "scene": "Gala guests and blue sphere",
+      "topic": "holiday",
+      "placement": "hold",
+      "source_class": "uncertain",
+      "reuse": "verify real vs concept before use",
+      "scene_group": "I039",
+      "dimensions": [
+        1672,
+        941
+      ]
     },
     {
       "name": "photo_2026-10-29 06.36.57.jpeg",
@@ -515,11 +951,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-10-29T13:36:55.786Z",
       "path": "est/drive-library/holiday-unverified/1HVYV9vK04xuLWcza7SWUjoLv92_X89ls-photo_2026-10-29-06.36.57.jpeg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Holiday gala staging and coordinated LED walls",
       "category": "holiday-unverified",
       "sha256": "1a93eba099a096fdc80e8099da7355d4fbe82040116e9b921843adb1272e665d",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I040",
+      "scene": "Winter sphere and wall campaign graphic",
+      "topic": "holiday",
+      "placement": "hold",
+      "source_class": "ad",
+      "reuse": "campaign reference only, no article reuse",
+      "scene_group": "I040",
+      "dimensions": [
+        960,
+        1280
+      ]
     },
     {
       "name": "photo_2026-10-29 06.37.04.jpeg",
@@ -528,11 +975,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-10-29T13:36:55.786Z",
       "path": "est/drive-library/holiday-unverified/1jpiTwNsRRuO-9JByKDs7KjOUo9LVNzI1-photo_2026-10-29-06.37.04.jpeg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Holiday gala staging and coordinated LED walls",
       "category": "holiday-unverified",
       "sha256": "3065319b632daab9a2c4fba2f867922fe34251858fc1ecd7fca57e9d3e8521a8",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I041",
+      "scene": "Snow globe campaign",
+      "topic": "holiday",
+      "placement": "hold",
+      "source_class": "ad",
+      "reuse": "campaign reference only, no article reuse",
+      "scene_group": "I041",
+      "dimensions": [
+        960,
+        1280
+      ]
     },
     {
       "name": "photo_2026-10-29 06.36.59.jpeg",
@@ -541,11 +999,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-10-29T13:36:55.783Z",
       "path": "est/drive-library/holiday-unverified/1OYFGRjjes5potzM0wcsHCsEGvgZpi1La-photo_2026-10-29-06.36.59.jpeg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Holiday gala staging and coordinated LED walls",
       "category": "holiday-unverified",
       "sha256": "8623fbfff702f185aafef6f24b52f1ff8cfb76ac9f23a7bab7136bff15f8bf63",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I042",
+      "scene": "Holiday selfie and red sphere ad",
+      "topic": "holiday",
+      "placement": "hold",
+      "source_class": "ad",
+      "reuse": "campaign reference only, no article reuse",
+      "scene_group": "I042",
+      "dimensions": [
+        960,
+        1280
+      ]
     },
     {
       "name": "photo_2026-10-29 06.36.54.jpeg",
@@ -554,11 +1023,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-10-29T13:36:46.207Z",
       "path": "est/drive-library/holiday-unverified/1F2Dig0Pw8p-4ooiVJfsvkzr8X96aT7_8-photo_2026-10-29-06.36.54.jpeg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Holiday gala staging and coordinated LED walls",
       "category": "holiday-unverified",
       "sha256": "eb852aca014a83c7ad8c17b7f65a54b8b5252f30aab3fce4f783fd4fd1d86dab",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I043",
+      "scene": "Portrait sphere photo station ad",
+      "topic": "holiday",
+      "placement": "hold",
+      "source_class": "ad",
+      "reuse": "campaign reference only, no article reuse",
+      "scene_group": "I043",
+      "dimensions": [
+        960,
+        1280
+      ]
     },
     {
       "name": "photo_2026-10-29 06.36.52.jpeg",
@@ -567,11 +1047,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-10-29T13:36:46.183Z",
       "path": "est/drive-library/holiday-unverified/15ylevchuOPrHkftaVeG9yhDfzool4T8r-photo_2026-10-29-06.36.52.jpeg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Holiday gala staging and coordinated LED walls",
       "category": "holiday-unverified",
       "sha256": "c0f47309054e36cbf49fccf579a8ddab65981e8ae6898a77dde1c2b14615483c",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I044",
+      "scene": "Blue year recap columns ad",
+      "topic": "holiday",
+      "placement": "hold",
+      "source_class": "ad",
+      "reuse": "campaign reference only, no article reuse",
+      "scene_group": "I044",
+      "dimensions": [
+        960,
+        1280
+      ]
     },
     {
       "name": "photo_2026-10-29 06.36.55.jpeg",
@@ -580,11 +1071,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-10-29T13:36:46.172Z",
       "path": "est/drive-library/holiday-unverified/1tUBc4naEim3LNRW48vGcTu06hIJVir-t-photo_2026-10-29-06.36.55.jpeg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Holiday gala staging and coordinated LED walls",
       "category": "holiday-unverified",
       "sha256": "e468843de3e038e753dc3157a6b9bbbfbe9ca751b707cfe9a521870fe0c20a63",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I045",
+      "scene": "Photo booth with snowflake backdrop ad",
+      "topic": "holiday",
+      "placement": "hold",
+      "source_class": "ad",
+      "reuse": "campaign reference only, no article reuse",
+      "scene_group": "I045",
+      "dimensions": [
+        960,
+        1280
+      ]
     },
     {
       "name": "photo_2026-10-29 06.36.49.jpeg",
@@ -593,11 +1095,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-10-29T13:36:45.995Z",
       "path": "est/drive-library/holiday-unverified/1_a21Rr52qKBWIH1hMO633aTFAPABR34l-photo_2026-10-29-06.36.49.jpeg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Holiday gala staging and coordinated LED walls",
       "category": "holiday-unverified",
       "sha256": "3a1f3541ee5aef9298b10226072f89fafee1c3004dc9b3a4b6615f5aae7e0432",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I046",
+      "scene": "Winter scene panoramic wall ad",
+      "topic": "holiday",
+      "placement": "hold",
+      "source_class": "ad",
+      "reuse": "campaign reference only, no article reuse",
+      "scene_group": "I046",
+      "dimensions": [
+        960,
+        1280
+      ]
     },
     {
       "name": "image 728.jpg",
@@ -606,11 +1119,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T14:05:06.000Z",
       "path": "est/drive-library/concept-library/1LWqwGnZbZ8cMZf2fQqvYq2RuxwLbhsZY-image-728.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Live AV production, lighting and camera positions",
       "category": "concept-library",
       "sha256": "87b2ebb53879d7756d9c97479cfb316f3d27239d0b1ea0d993e7bb39ec6b9514",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I047",
+      "scene": "Floor stage light facing performers",
+      "topic": "production",
+      "placement": "hero/body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I047",
+      "dimensions": [
+        2409,
+        1399
+      ]
     },
     {
       "name": "image 729.jpg",
@@ -619,11 +1143,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T14:04:26.000Z",
       "path": "est/drive-library/concept-library/1Hae19YDBisZDY_Aotxu7KRJeI-IjAWUA-image-729.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Live AV production, lighting and camera positions",
       "category": "concept-library",
       "sha256": "e9c3971a3c3ce6aacd6ad2fe77a3288d82ae5635635f381477d4c3cc7d814ba2",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I048",
+      "scene": "Mixing consoles overlooking concert",
+      "topic": "production",
+      "placement": "body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I048",
+      "dimensions": [
+        2946,
+        2163
+      ]
     },
     {
       "name": "image 725.jpg",
@@ -632,11 +1167,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T14:04:06.000Z",
       "path": "est/drive-library/concept-library/10j49JQeV-jgD7YgJlEo-2IeiMsz3k_ZE-image-725.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Live AV production, lighting and camera positions",
       "category": "concept-library",
       "sha256": "c3392a86ada198d661daf6a3f70e795986cea5ee0625f1e55b7555d6fee72dc0",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I049",
+      "scene": "Handheld microphone facing empty seats",
+      "topic": "production",
+      "placement": "body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I049",
+      "dimensions": [
+        1616,
+        2157
+      ]
     },
     {
       "name": "Rectangle 409.jpg",
@@ -645,11 +1191,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T14:03:30.000Z",
       "path": "est/drive-library/concept-library/1VpBrpQg8aET_Pj9hqcg32pkAT3cQl9iO-rectangle-409.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Conference stage sightlines and presenter cues",
       "category": "concept-library",
       "sha256": "5b473a42d134df3de2eea4adcdd9696f5af0c0e7a718d37c566d9590ebf1b56e",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I050",
+      "scene": "Blue stage with vertical panels and central sphere",
+      "topic": "keynote",
+      "placement": "hero/body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I050",
+      "dimensions": [
+        2987,
+        1373
+      ]
     },
     {
       "name": "image 7232540.jpg",
@@ -658,11 +1215,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T14:03:08.000Z",
       "path": "est/drive-library/concept-library/1CgNji3_EsxpqzSdm7lm5yx9u15UhCuEe-image-7232540.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Immersive staging and multi-surface visual design",
       "category": "concept-library",
       "sha256": "021c0101979050a71a5689bf0da46e346c929760ff07a2857810ee6e61edebc9",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I051",
+      "scene": "Paired overhead spheres and panoramic wave wall",
+      "topic": "immersive",
+      "placement": "hero/body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I051",
+      "dimensions": [
+        2991,
+        1426
+      ]
     },
     {
       "name": "image 723540.jpg",
@@ -671,11 +1239,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T14:02:42.000Z",
       "path": "est/drive-library/concept-library/1LYP_Qx02msPUeb6iSdn5TUdC9pqE09z2-image-723540.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Conference stage sightlines and presenter cues",
       "category": "concept-library",
       "sha256": "c796b20a544411e0c37288b7a35379a30613d5791217191885c6d383be001c20",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I052",
+      "scene": "Speaker framed by angled panels",
+      "topic": "keynote",
+      "placement": "body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I052",
+      "dimensions": [
+        1560,
+        2093
+      ]
     },
     {
       "name": "Rectangle 2540.jpg",
@@ -684,11 +1263,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T14:01:58.000Z",
       "path": "est/drive-library/concept-library/1wUACaDueNH5z3n8uIyRoeIRO9rSIAYIF-rectangle-2540.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "LED wall rental for reception, presentations and backdrops",
       "category": "concept-library",
       "sha256": "0a84fb45dad2575185a902f2900bbc7cd92fd6ba6af56864d3b73a8153ed8115",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I053",
+      "scene": "Blue screen behind white reception desk",
+      "topic": "wall",
+      "placement": "body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I053",
+      "dimensions": [
+        2215,
+        2738
+      ]
     },
     {
       "name": "image 71202.jpg",
@@ -697,11 +1287,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T14:01:30.000Z",
       "path": "est/drive-library/concept-library/1ujWlYiTdJTKAPFtGIw2Le2dJFC-OrDch-image-71202.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "LED wall rental for reception, presentations and backdrops",
       "category": "concept-library",
       "sha256": "d76f938c9887f9f5087f64149a6e58d8e09e61233343192afa3d2536086fefcc",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I054",
+      "scene": "Blue starburst wall at ballroom station",
+      "topic": "wall",
+      "placement": "body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I054",
+      "dimensions": [
+        2683,
+        2147
+      ]
     },
     {
       "name": "Rectangle 2440.jpg",
@@ -710,11 +1311,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T14:01:08.000Z",
       "path": "est/drive-library/concept-library/1KXvaP5yMWMxgKUjanGWNI99TVZLR-2Mp-rectangle-2440.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "LED wall rental for reception, presentations and backdrops",
       "category": "concept-library",
       "sha256": "477bba405dba9d7573a4a1830253de910b204743c9f1c1c7223f927be18a1314",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I055",
+      "scene": "Mountain landscape backdrop behind counter",
+      "topic": "wall",
+      "placement": "body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I055",
+      "dimensions": [
+        2485,
+        2108
+      ]
     },
     {
       "name": "image 703.jpg",
@@ -723,11 +1335,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T14:00:32.000Z",
       "path": "est/drive-library/concept-library/1vf-S4UmYm-q8YDYGKNj6BxrmSWP2eXIB-image-703.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "LED wall rental for reception, presentations and backdrops",
       "category": "concept-library",
       "sha256": "14b22a0a2a3dcea4b57819439e03e3ab1c148716b0c4ba01bdbe304a3fd71c6c",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I056",
+      "scene": "Tropical wall behind illuminated reception stand",
+      "topic": "wall",
+      "placement": "body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I056",
+      "dimensions": [
+        2609,
+        2461
+      ]
     },
     {
       "name": "Rectangle 2403.jpg",
@@ -736,11 +1359,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T14:00:10.000Z",
       "path": "est/drive-library/concept-library/1vL2q8_4YyPlDAYdRuX3AAfOzmPrKD7v1-rectangle-2403.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "LED wall rental for reception, presentations and backdrops",
       "category": "concept-library",
       "sha256": "989172dd980f6547846b641c8243509ae33e503827a92856e69bce6a835f7854",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I057",
+      "scene": "Presenter beside angled blue corner display",
+      "topic": "wall",
+      "placement": "body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I057",
+      "dimensions": [
+        1940,
+        2245
+      ]
     },
     {
       "name": "Rectangle 2340.jpg",
@@ -749,11 +1383,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T13:59:48.000Z",
       "path": "est/drive-library/concept-library/1h2rnY3bWvOEGzcIx0VeAqfuCcRxohF69-rectangle-2340.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Immersive staging and multi-surface visual design",
       "category": "concept-library",
       "sha256": "38c380c3dcfbe90fda6e66fd5d6d624268942c472a720b2efddbbed413f043fd",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I058",
+      "scene": "Sphere atop patterned column",
+      "topic": "immersive",
+      "placement": "body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I058",
+      "dimensions": [
+        2236,
+        1780
+      ]
     },
     {
       "name": "Rectangle 21240.jpg",
@@ -762,11 +1407,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T13:59:22.000Z",
       "path": "est/drive-library/concept-library/1gkqcP2XgACfKorq_CeplD7T_Z-hN9ugs-rectangle-21240.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Immersive staging and multi-surface visual design",
       "category": "concept-library",
       "sha256": "ea99d08c8edcba7392eaf4dc197fc36fdf2bfa52dbe3183c9478731861223f67",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I059",
+      "scene": "Visitor beside luminous display column",
+      "topic": "immersive",
+      "placement": "body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I059",
+      "dimensions": [
+        1414,
+        1048
+      ]
     },
     {
       "name": "Rectangle 2240.jpg",
@@ -775,11 +1431,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T13:59:00.000Z",
       "path": "est/drive-library/concept-library/1aquXY8wybzDhYlE0fzO9x3pNvoRs3Csg-rectangle-2240.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Branded booth content and LED sphere integration",
       "category": "concept-library",
       "sha256": "e4bb48710b5fafe24672aa40c36636c7f5ea66880744be202b1766274d31872b",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I060",
+      "scene": "Branded sphere and rectangular wall beside aisle",
+      "topic": "booth",
+      "placement": "hero/body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I060",
+      "dimensions": [
+        2431,
+        1613
+      ]
     },
     {
       "name": "Rectangle 240.jpg",
@@ -788,11 +1455,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T13:58:42.000Z",
       "path": "est/drive-library/concept-library/1nOlAov6EDE_rxAUmjB8YQ1wCgQyrLwg1-rectangle-240.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "LED sphere content mapping and display tests",
       "category": "concept-library",
       "sha256": "cacc04ddf2e5d85d254f0d460b631f9a2964a59468fcaa974579ba5a32e3cf28",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I061",
+      "scene": "Person between two soccer displays",
+      "topic": "demo",
+      "placement": "hero/body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I061",
+      "dimensions": [
+        2725,
+        1725
+      ]
     },
     {
       "name": "image 699.jpg",
@@ -801,11 +1479,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T13:58:22.000Z",
       "path": "est/drive-library/concept-library/1izEfpAfX0N-9oeOgrg3AU2cZBel5COkE-image-699.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Live AV production, lighting and camera positions",
       "category": "concept-library",
       "sha256": "d0b1faf0eb669fb9df1886fad613b822fe767f9e21736dec1223cad0ce4a7215",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I062",
+      "scene": "Road cases and crew facing ballroom wall",
+      "topic": "production",
+      "placement": "body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I062",
+      "dimensions": [
+        2484,
+        1776
+      ]
     },
     {
       "name": "Rectangle 394.jpg",
@@ -814,11 +1503,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T13:58:00.000Z",
       "path": "est/drive-library/concept-library/1Se4KM37Lcv2lTOjrNbBcWWRmNfv5PS95-rectangle-394.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Conference stage sightlines and presenter cues",
       "category": "concept-library",
       "sha256": "d8cd140bea77736bdf691d04443404d886cdd9312cf2b9be860054be546432d5",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I063",
+      "scene": "Seated audience facing sphere and curved panels",
+      "topic": "keynote",
+      "placement": "hero/body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I063",
+      "dimensions": [
+        3070,
+        1785
+      ]
     },
     {
       "name": "Rectangle 393.jpg",
@@ -827,11 +1527,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T13:57:24.000Z",
       "path": "est/drive-library/concept-library/1imbKB8ZWvUPACyBvdrtdryiRWT2uYwPy-rectangle-393.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Conference stage sightlines and presenter cues",
       "category": "concept-library",
       "sha256": "093e6dfd8ade25099c108713c7fae4ddfa646a6f59b87244192f9cf2f4072732",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I064",
+      "scene": "Seated audience facing sphere and curved panels",
+      "topic": "keynote",
+      "placement": "hero/body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I063",
+      "dimensions": [
+        2488,
+        1481
+      ]
     },
     {
       "name": "image 701.jpg",
@@ -840,11 +1551,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T13:56:38.000Z",
       "path": "est/drive-library/concept-library/1qRbQeG5ShZpGbp0ZVfAwt_VCmjrnLrl7-image-701.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "LED sphere content mapping and display tests",
       "category": "concept-library",
       "sha256": "d8ecd34faa08c4a68efe0193e9122a465f5a95daae455e3101a445ee433f6b57",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I065",
+      "scene": "Staff portrait with dark sphere",
+      "topic": "demo",
+      "placement": "hero/body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I065",
+      "dimensions": [
+        3572,
+        2381
+      ]
     },
     {
       "name": "image 6239.jpg",
@@ -853,11 +1575,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T13:56:22.000Z",
       "path": "est/drive-library/concept-library/1DBQtehIpilvGNtU-rJervCxBp1dovtlM-image-6239.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Trade show traffic, viewing angles and booth placement",
       "category": "concept-library",
       "sha256": "aec272d7a041fb4da746eda0a5699b4d8b1550dd4e884a588c2cd6378136f04c",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I066",
+      "scene": "Faces spanning a large sphere in crowded booth",
+      "topic": "expo",
+      "placement": "body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I066",
+      "dimensions": [
+        2613,
+        2389
+      ]
     },
     {
       "name": "image 7202.jpg",
@@ -866,11 +1599,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T13:55:56.000Z",
       "path": "est/drive-library/concept-library/1oUozUCE31WyjIgsm1IkzNuwmFW9YtSNZ-image-7202.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Immersive staging and multi-surface visual design",
       "category": "concept-library",
       "sha256": "8110e81cf3b61539be1ef0e7b64e363adea93d4c7f79c51bcd4280419d93656a",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I067",
+      "scene": "Elevated sphere framed by overhead ribbon screen",
+      "topic": "immersive",
+      "placement": "body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I067",
+      "dimensions": [
+        2403,
+        2197
+      ]
     },
     {
       "name": "Gemini_Generated_Image_nn1tbxnn1tbxnn1t 1.jpg",
@@ -879,11 +1623,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T13:51:28.000Z",
       "path": "est/drive-library/concept-library/13apVl3YCfB-teWos6axzFTDdVpk5RniA-gemini_generated_image_nn1tbxnn1tbxnn1t-1.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Trade show traffic, viewing angles and booth placement",
       "category": "concept-library",
       "sha256": "445e5da89df465775a3ffcf315495809069e7a889a03bbb8c6ce085f191b0825",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I068",
+      "scene": "High view of central island and booths",
+      "topic": "expo",
+      "placement": "hero/body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I068",
+      "dimensions": [
+        3273,
+        1296
+      ]
     },
     {
       "name": "image 6432.jpg",
@@ -892,11 +1647,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T13:50:54.000Z",
       "path": "est/drive-library/concept-library/1_JPH4B6WeQB1guAKpIOmfpMqyGV4cCjS-image-6432.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Trade show traffic, viewing angles and booth placement",
       "category": "concept-library",
       "sha256": "7a82e5af9a0627200fa94136396ccfa89e1c83baff4b20ee183032ba4642e030",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I069",
+      "scene": "Audience close to reflective sphere",
+      "topic": "expo",
+      "placement": "body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I069",
+      "dimensions": [
+        1418,
+        1529
+      ]
     },
     {
       "name": "image 702.jpg",
@@ -905,11 +1671,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T13:50:38.000Z",
       "path": "est/drive-library/concept-library/1kfMbKzJFrxlWt1egkDET-h2icefr8TZO-image-702.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Trade show traffic, viewing angles and booth placement",
       "category": "concept-library",
       "sha256": "a6c1b9bc1d9b2797ab2843fe2d9c9742cbff11f04c7f3973d9595cf33ce8e1cd",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I070",
+      "scene": "Logo sphere within truss frame",
+      "topic": "expo",
+      "placement": "body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I070",
+      "dimensions": [
+        2202,
+        2013
+      ]
     },
     {
       "name": "image 643.jpg",
@@ -918,11 +1695,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T13:42:44.000Z",
       "path": "est/drive-library/concept-library/1tb-c-26PZKtFawRZ_QMow8pO_OHDy6ab-image-643.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Immersive staging and multi-surface visual design",
       "category": "concept-library",
       "sha256": "6b74cb6bf5d5a8be2c064a1c46af2b60f53febf8fd97cd8854e5d30e12a68ddf",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I071",
+      "scene": "Sphere and wraparound screens in dark gallery",
+      "topic": "immersive",
+      "placement": "hero/body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I071",
+      "dimensions": [
+        2760,
+        1761
+      ]
     },
     {
       "name": "image 644.jpg",
@@ -931,11 +1719,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T13:42:24.000Z",
       "path": "est/drive-library/concept-library/1q9lsb6n5wKPSoqCTI1hXuUJTHsrZeOVb-image-644.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Immersive staging and multi-surface visual design",
       "category": "concept-library",
       "sha256": "d0380e44862e3f416c09c90a27556e5765d2a00ab883ccac5fa1fd950a75b084",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I072",
+      "scene": "Aerial stadium spectacle",
+      "topic": "immersive",
+      "placement": "body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I072",
+      "dimensions": [
+        1793,
+        2342
+      ]
     },
     {
       "name": "image 639.jpg",
@@ -944,11 +1743,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T13:41:58.000Z",
       "path": "est/drive-library/concept-library/111SRVJOrgiZ00X8ys52ejyUJIn82QbwY-image-639.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Branded booth content and LED sphere integration",
       "category": "concept-library",
       "sha256": "8ef3882d1afc974968cccd273d1cb955d1b0aaf75bebd6fc006ddd91d2f28d0d",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I073",
+      "scene": "Suspended logo sphere over reception counter",
+      "topic": "booth",
+      "placement": "body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I073",
+      "dimensions": [
+        2382,
+        2178
+      ]
     },
     {
       "name": "Rectangle 227.jpg",
@@ -957,11 +1767,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T13:41:20.000Z",
       "path": "est/drive-library/concept-library/1McW3mG3R7QtHi98SrYigRZyEC7NUk6gm-rectangle-227.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Conference stage sightlines and presenter cues",
       "category": "concept-library",
       "sha256": "619f39c9686de6d92842fdf81537b352029da95196b93b5d94dfc25b79defed0",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I074",
+      "scene": "Blue suspended globe over audience",
+      "topic": "keynote",
+      "placement": "body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I074",
+      "dimensions": [
+        2451,
+        2121
+      ]
     },
     {
       "name": "Rectangle 228.jpg",
@@ -970,11 +1791,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T13:40:58.000Z",
       "path": "est/drive-library/concept-library/1FitjBe6xNZswSKtTAg8P91_kMNtIEKtC-rectangle-228.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Conference stage sightlines and presenter cues",
       "category": "concept-library",
       "sha256": "2d97fc9fa7d30eeed504e70159a156700428dbaa7f73eb86f7f3e97472e468d2",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I075",
+      "scene": "Bright auditorium with sphere and wide wall",
+      "topic": "keynote",
+      "placement": "body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I075",
+      "dimensions": [
+        2166,
+        1851
+      ]
     },
     {
       "name": "Rectangle 225.jpg",
@@ -983,11 +1815,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T13:40:32.000Z",
       "path": "est/drive-library/concept-library/1Gww4fk4AyUPhH2MJcHJixF2CrC1Wsdz4-rectangle-225.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Trade show traffic, viewing angles and booth placement",
       "category": "concept-library",
       "sha256": "17125eb7d2e3a857bd4524393e798b3549cda6d0fea9789b98c41254d81063c2",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I076",
+      "scene": "Orange sphere surrounded by aisle traffic",
+      "topic": "expo",
+      "placement": "hero/body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I076",
+      "dimensions": [
+        2267,
+        1294
+      ]
     },
     {
       "name": "Rectangle 224.jpg",
@@ -996,11 +1839,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T13:39:46.000Z",
       "path": "est/drive-library/concept-library/1SnPQ-SJV-M8ZeCzJAJk8LCJCxLz9LtX8-rectangle-224.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Live AV production, lighting and camera positions",
       "category": "concept-library",
       "sha256": "c3e78ac5eb38e4f88535dc5ce2dd13e2b83ae387619de93226921055c9034fd1",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I077",
+      "scene": "Purple sphere beside stage performer",
+      "topic": "production",
+      "placement": "body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I077",
+      "dimensions": [
+        2397,
+        2616
+      ]
     },
     {
       "name": "Rectangle 223.jpg",
@@ -1009,11 +1863,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T13:37:20.000Z",
       "path": "est/drive-library/concept-library/1D_GAC4H8baYm2AcnS6ppPbtVwJ_cPVzg-rectangle-223.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Trade show traffic, viewing angles and booth placement",
       "category": "concept-library",
       "sha256": "f1d2e2467ce5077d47420a25c1cb5a5820cda6af347288cb1a7bb6d3dea3ca19",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I078",
+      "scene": "Visitor reaches toward sphere surface",
+      "topic": "expo",
+      "placement": "body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I078",
+      "dimensions": [
+        1404,
+        1498
+      ]
     },
     {
       "name": "Rectangle 222.jpg",
@@ -1022,11 +1887,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T13:36:54.000Z",
       "path": "est/drive-library/concept-library/1jFQi9mmRj_knBOmbl5ojM8dLyd1AOxgC-rectangle-222.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Live AV production, lighting and camera positions",
       "category": "concept-library",
       "sha256": "a55ba4e07ae0a6d7251a839eb0398af2918b06842be0ae6f69edf87a5ad723ae",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I079",
+      "scene": "Phone filming sphere above crowd",
+      "topic": "production",
+      "placement": "body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I079",
+      "dimensions": [
+        1198,
+        1279
+      ]
     },
     {
       "name": "image 570.jpg",
@@ -1035,11 +1911,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T13:36:26.000Z",
       "path": "est/drive-library/concept-library/1xp1LTmLkGigzqGEzJSJG_53unyfo2adC-image-570.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Live AV production, lighting and camera positions",
       "category": "concept-library",
       "sha256": "bff4663d3f13098771f097af2e2fe3fcb90a44a45bca33a5eca92013b334c1ea",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I080",
+      "scene": "High view of central stage with sphere",
+      "topic": "production",
+      "placement": "body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I080",
+      "dimensions": [
+        1415,
+        831
+      ]
     },
     {
       "name": "image 558.jpg",
@@ -1048,11 +1935,22 @@
       "mime_type": "image/jpeg",
       "modified_time": "2026-07-14T13:35:50.000Z",
       "path": "est/drive-library/concept-library/1-NyQcigp_ighZhq80iMOcf_DEvZ3HIlE-image-558.jpg",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "LED wall rental for reception, presentations and backdrops",
       "category": "concept-library",
       "sha256": "0e33d93ed7cc50fc86e60c87c22fe611d5f9ce586bcb2aa0516c34203fccd0ee",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I081",
+      "scene": "Presenter next to wall viewed from side",
+      "topic": "wall",
+      "placement": "body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I081",
+      "dimensions": [
+        1357,
+        895
+      ]
     },
     {
       "name": "image 548.png",
@@ -1061,11 +1959,22 @@
       "mime_type": "image/png",
       "modified_time": "2026-07-14T13:35:22.000Z",
       "path": "est/drive-library/concept-library/1y6Ko1UQXQt_URORScviwf3CNzl5tSRaF-image-548.png",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Trade show traffic, viewing angles and booth placement",
       "category": "concept-library",
       "sha256": "9ef39ebf773a452bbcd1e48d6551f80006d2d8b6bd4d05b197ec464a2508a9bb",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I082",
+      "scene": "Blue sphere surrounded by exhibition crowd",
+      "topic": "expo",
+      "placement": "body",
+      "source_class": "concept",
+      "reuse": "single use only, require unused evidence and Concept rendering label",
+      "scene_group": "I076",
+      "dimensions": [
+        1246,
+        726
+      ]
     },
     {
       "name": "3.png",
@@ -1074,11 +1983,22 @@
       "mime_type": "image/png",
       "modified_time": "2026-04-17T23:06:41.000Z",
       "path": "est/drive-library/concept-library-ads/1eAVLIR5SiYSeOZcFEHzumVXr5Vv17WzM-3.png",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Live AV production, lighting and camera positions",
       "category": "concept-library-ads",
       "sha256": "3b8ac27cd2d7162280725d09cc599b6dd0435fb422218398920252c530687b24",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I083",
+      "scene": "Phone capture campaign",
+      "topic": "production",
+      "placement": "hold",
+      "source_class": "ad",
+      "reuse": "campaign reference only, no article reuse",
+      "scene_group": "I079",
+      "dimensions": [
+        1080,
+        1350
+      ]
     },
     {
       "name": "5.png",
@@ -1087,11 +2007,22 @@
       "mime_type": "image/png",
       "modified_time": "2026-04-17T23:06:41.000Z",
       "path": "est/drive-library/concept-library-ads/1C1Z_knNbm9v9q06toY7GHnwmZa0-O7su-5.png",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Trade show traffic, viewing angles and booth placement",
       "category": "concept-library-ads",
       "sha256": "3a4d89ed28e74974bb4379994251d2e1cc7bd729f4f504b9012d6afb05bb6cf5",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I084",
+      "scene": "Orange sphere brand recall campaign",
+      "topic": "expo",
+      "placement": "hold",
+      "source_class": "ad",
+      "reuse": "campaign reference only, no article reuse",
+      "scene_group": "I076",
+      "dimensions": [
+        1080,
+        1350
+      ]
     },
     {
       "name": "6.png",
@@ -1100,11 +2031,22 @@
       "mime_type": "image/png",
       "modified_time": "2026-04-17T23:06:41.000Z",
       "path": "est/drive-library/concept-library-ads/1fOP0DWjCSrhekNN-FkjMgBikAx_kLdas-6.png",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Trade show traffic, viewing angles and booth placement",
       "category": "concept-library-ads",
       "sha256": "88b4ead0127282a10d1fe66b3b88994afed4f08749f9edb1c7d3008378de6e77",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I085",
+      "scene": "Colorful sphere campaign",
+      "topic": "expo",
+      "placement": "hold",
+      "source_class": "ad",
+      "reuse": "campaign reference only, no article reuse",
+      "scene_group": "I085",
+      "dimensions": [
+        1080,
+        1350
+      ]
     },
     {
       "name": "7.png",
@@ -1113,11 +2055,22 @@
       "mime_type": "image/png",
       "modified_time": "2026-04-17T23:06:41.000Z",
       "path": "est/drive-library/concept-library-ads/1BuRSXWh6LYniKHQ5H5a2bugbxungir3Y-7.png",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Conference stage sightlines and presenter cues",
       "category": "concept-library-ads",
       "sha256": "9193c5f7fc0dece2bd36c1991d21d89d357261de1277b2691ebf8f2f85cff5f4",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I086",
+      "scene": "Auditorium campaign",
+      "topic": "keynote",
+      "placement": "hold",
+      "source_class": "ad",
+      "reuse": "campaign reference only, no article reuse",
+      "scene_group": "I075",
+      "dimensions": [
+        1080,
+        1350
+      ]
     },
     {
       "name": "8.png",
@@ -1126,11 +2079,22 @@
       "mime_type": "image/png",
       "modified_time": "2026-04-17T23:06:41.000Z",
       "path": "est/drive-library/concept-library-ads/1tj7a8xSxZXLbMTkrjhHTTy4yW_N8ifFC-8.png",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Trade show traffic, viewing angles and booth placement",
       "category": "concept-library-ads",
       "sha256": "51f0d505e2c7c50ea5a3f6a614a9f36808dd17ddff0aebf64c60ad4c4d05c3d3",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I087",
+      "scene": "Visitor engagement campaign",
+      "topic": "expo",
+      "placement": "hold",
+      "source_class": "ad",
+      "reuse": "campaign reference only, no article reuse",
+      "scene_group": "I087",
+      "dimensions": [
+        1080,
+        1350
+      ]
     },
     {
       "name": "1 (1).png",
@@ -1139,11 +2103,22 @@
       "mime_type": "image/png",
       "modified_time": "2026-04-17T22:41:25.000Z",
       "path": "est/drive-library/concept-library-ads/1btygMkc22t0jDiYC6sBlNWxdxbSkoeZh-1-1-.png",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Conference stage sightlines and presenter cues",
       "category": "concept-library-ads",
       "sha256": "e7ac56b3321f22f0126b8401acd0e27aef4f0660508a9f7030f84d45a88c1325",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I088",
+      "scene": "Suspended globe creative",
+      "topic": "keynote",
+      "placement": "hold",
+      "source_class": "ad",
+      "reuse": "campaign reference only, no article reuse",
+      "scene_group": "I074",
+      "dimensions": [
+        1080,
+        1350
+      ]
     },
     {
       "name": "4.png",
@@ -1152,11 +2127,22 @@
       "mime_type": "image/png",
       "modified_time": "2026-04-17T22:41:24.000Z",
       "path": "est/drive-library/concept-library-ads/1OF6tUejuEY5kGdVcM2KkGASzNAeaOzat-4.png",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Live AV production, lighting and camera positions",
       "category": "concept-library-ads",
       "sha256": "51c0ad94d042417a05d0dbe19daefe33099632b13308f6818e4a4e8b5291c0f8",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I089",
+      "scene": "Arena crowd campaign",
+      "topic": "production",
+      "placement": "hold",
+      "source_class": "ad",
+      "reuse": "campaign reference only, no article reuse",
+      "scene_group": "I080",
+      "dimensions": [
+        1080,
+        1350
+      ]
     },
     {
       "name": "2.png",
@@ -1165,11 +2151,22 @@
       "mime_type": "image/png",
       "modified_time": "2026-04-17T22:41:23.000Z",
       "path": "est/drive-library/concept-library-ads/1HhdUcf_YejndOA8niwvkBYH8rQCf8HzS-2.png",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Trade show traffic, viewing angles and booth placement",
       "category": "concept-library-ads",
       "sha256": "aa759951aa98761c5ff6f9775a5f8846bef048c03d828278cdf1651438a7a8a2",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I090",
+      "scene": "Close interaction campaign",
+      "topic": "expo",
+      "placement": "hold",
+      "source_class": "ad",
+      "reuse": "campaign reference only, no article reuse",
+      "scene_group": "I078",
+      "dimensions": [
+        1080,
+        1350
+      ]
     },
     {
       "name": "1.png",
@@ -1178,11 +2175,22 @@
       "mime_type": "image/png",
       "modified_time": "2026-04-17T22:41:22.000Z",
       "path": "est/drive-library/concept-library-ads/169yBjedRl6YTz_tdddIwfb6NEnTgFWQw-1.png",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Conference stage sightlines and presenter cues",
       "category": "concept-library-ads",
       "sha256": "f55acc644d0a16f7d8ee5312cacfd77b18e855f6b43bcf60c2aec8cd3e43e479",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I091",
+      "scene": "Globe engagement campaign",
+      "topic": "keynote",
+      "placement": "hold",
+      "source_class": "ad",
+      "reuse": "campaign reference only, no article reuse",
+      "scene_group": "I074",
+      "dimensions": [
+        1080,
+        1350
+      ]
     },
     {
       "name": "9.png",
@@ -1191,11 +2199,22 @@
       "mime_type": "image/png",
       "modified_time": "2026-04-17T22:41:19.000Z",
       "path": "est/drive-library/concept-library-ads/1i8ob613IPZx09P-uTpGHxwvA6JcJccLg-9.png",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "thumbnail_reviewed",
+      "usage": "Live AV production, lighting and camera positions",
       "category": "concept-library-ads",
       "sha256": "b53c9585093c4e36baeb6667501e1de4fdbf5dd3d255a167a892314707419d60",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "I092",
+      "scene": "Stage performer campaign",
+      "topic": "production",
+      "placement": "hold",
+      "source_class": "ad",
+      "reuse": "campaign reference only, no article reuse",
+      "scene_group": "I077",
+      "dimensions": [
+        1080,
+        1350
+      ]
     }
   ],
   "videos": [
@@ -1206,10 +2225,31 @@
       "mime_type": "video/mp4",
       "size": "7095579",
       "path": "est/drive-library/videos-unreviewed/1DrY8VYQCfZd0xfnY9GAQ5toIlYorRKJX-2_3_la28_olympics_setup.mp4",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "sampled_frames",
+      "usage": "Conference stage sightlines and presenter cues",
       "sha256": "a83216b1a96ab4ee8e7a33771a9125ede283754933170564c4eb8a6898c9af14",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "V001",
+      "scene": "Changing sphere content between vertical screens with presenter",
+      "topic": "keynote",
+      "placement": "video",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "V001",
+      "dimensions": [
+        848,
+        478
+      ],
+      "duration_s": 34.85,
+      "sample_s": [
+        2.92,
+        8.72,
+        14.52,
+        20.35,
+        26.15,
+        31.95
+      ],
+      "audio_track": true
     },
     {
       "name": "6_3_9Ft_NY_Opticon_Aug2026.MP4",
@@ -1218,10 +2258,31 @@
       "mime_type": "video/mp4",
       "size": "10147152",
       "path": "est/drive-library/videos-unreviewed/1oQIBBx7uuAZNDPFpJnV33Ih7OnuoWZ0G-6_3_9ft_ny_opticon_aug2026.mp4",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "sampled_frames",
+      "usage": "Trade show traffic, viewing angles and booth placement",
       "sha256": "b06e476aaad593feebbe53572c648073ead062b77cf46925340906602ddccdf9",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "V002",
+      "scene": "City and attendee montage with aisle sphere and end card",
+      "topic": "expo",
+      "placement": "video",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "V002",
+      "dimensions": [
+        720,
+        1280
+      ],
+      "duration_s": 38.17,
+      "sample_s": [
+        3.2,
+        9.57,
+        15.93,
+        22.27,
+        28.63,
+        35.0
+      ],
+      "audio_track": true
     },
     {
       "name": "2_1_9Ft_NY_Opticon_Aug2026.MP4",
@@ -1230,10 +2291,31 @@
       "mime_type": "video/mp4",
       "size": "6504933",
       "path": "est/drive-library/videos-unreviewed/1yFG_lZABAD7WqBNTNGyCk6Vg1W_fwJeg-2_1_9ft_ny_opticon_aug2026.mp4",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "sampled_frames",
+      "usage": "Trade show traffic, viewing angles and booth placement",
       "sha256": "9e45f0ebe646b7ffc961d99ee28332eae335807ce7136f3f16216ee397a57b43",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "V003",
+      "scene": "Color changes and face graphics amid crowd with sales end card",
+      "topic": "expo",
+      "placement": "video",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "V002",
+      "dimensions": [
+        720,
+        1280
+      ],
+      "duration_s": 29.63,
+      "sample_s": [
+        2.5,
+        7.43,
+        12.37,
+        17.3,
+        22.23,
+        27.17
+      ],
+      "audio_track": true
     },
     {
       "name": "3_Bundle_5Ft_4Ft_WalkMe-App_FIFA Party in Orlando_Final!.mp4",
@@ -1242,10 +2324,31 @@
       "mime_type": "video/mp4",
       "size": "89833900",
       "path": "est/drive-library/videos-unreviewed/1tk-aRsWnoBWxT7Yh1AYLChqcOXOran5d-3_bundle_5ft_4ft_walkme-app_fifa-party-in-orlando_final-.mp4",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "sampled_frames",
+      "usage": "Sports activation graphics and paired displays, no outdoor rental claims",
       "sha256": "9c22607195f54927d48819717ee9b42daa574c109e3ffb692f57e25ac665f878",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "V004",
+      "scene": "Transport and setup montage ending in illuminated ball displays",
+      "topic": "sports",
+      "placement": "video",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "V004",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "duration_s": 76.17,
+      "sample_s": [
+        6.37,
+        19.07,
+        31.77,
+        44.43,
+        57.13,
+        69.83
+      ],
+      "audio_track": true
     },
     {
       "name": "2_5Ft_Equifax_Gemini_St Louis Event.mp4",
@@ -1254,10 +2357,31 @@
       "mime_type": "video/mp4",
       "size": "53822996",
       "path": "est/drive-library/videos-unreviewed/1Qy2WyJKY7Wurou13IqJwIJYnnmR_nmqY-2_5ft_equifax_gemini_st-louis-event.mp4",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "sampled_frames",
+      "usage": "Conference stage sightlines and presenter cues",
       "sha256": "7a5dfe0a89eaeb44ade89ab2998317e0119f9f65525ba65ecc4c98a699e5626e",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "V005",
+      "scene": "Backstage test to presenter reveal with promotional titles",
+      "topic": "keynote",
+      "placement": "video",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "V005",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "duration_s": 48.73,
+      "sample_s": [
+        4.07,
+        12.2,
+        20.33,
+        28.43,
+        36.57,
+        44.7
+      ],
+      "audio_track": true
     },
     {
       "name": "1_5Ft_Adobe Summit 2026_final.mp4",
@@ -1266,10 +2390,31 @@
       "mime_type": "video/mp4",
       "size": "35313272",
       "path": "est/drive-library/videos-unreviewed/1klwwWSfOLzJXn_aIU1Z1Sy8UpyU8KgZB-1_5ft_adobe-summit-2026_final.mp4",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "sampled_frames",
+      "usage": "Branded booth content and LED sphere integration",
       "sha256": "ef647e69f4477b959fe984a11afc5d7c9c2fedf93e7545b58007dd4240472c15",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "V006",
+      "scene": "Red island walkthrough and animated sphere with editorial inserts",
+      "topic": "booth",
+      "placement": "video",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "V006",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "duration_s": 29.67,
+      "sample_s": [
+        2.5,
+        7.43,
+        12.37,
+        17.33,
+        22.27,
+        27.2
+      ],
+      "audio_track": true
     },
     {
       "name": "5_Logo_animations_samples.MOV",
@@ -1300,10 +2445,31 @@
       "mime_type": "video/mp4",
       "size": "18931930",
       "path": "est/drive-library/videos-unreviewed/1c3RMzjEmakc39c53FdwnTS8MRU8ExWxO-liv_nightclub_christmas-party.mp4",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "sampled_frames",
+      "usage": "Holiday gala staging and coordinated LED walls",
       "sha256": "984f3d8a9c80da2ea2b3c9006f4264d327ae9fcfe19eac7b4941bd0ad081e2a6",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "V009",
+      "scene": "Twin red spheres and matching holiday backdrop",
+      "topic": "holiday",
+      "placement": "video",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "V009",
+      "dimensions": [
+        720,
+        1280
+      ],
+      "duration_s": 17.9,
+      "sample_s": [
+        1.5,
+        4.5,
+        7.47,
+        10.47,
+        13.43,
+        16.44
+      ],
+      "audio_track": true
     },
     {
       "name": "Adobe_CNBC_Sphere.mov",
@@ -1312,10 +2478,31 @@
       "mime_type": "video/quicktime",
       "size": "68938038",
       "path": "est/drive-library/videos-unreviewed/1W8lPUp3yyfdsdr-rgBCPlWj48_0MfPIl-adobe_cnbc_sphere.mov",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "sampled_frames",
+      "usage": "Branded booth content and LED sphere integration",
       "sha256": "e1bdbf11381f3cd7ef312d9030cb459a201bce132dd07d641e844e5c51542252",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "V010",
+      "scene": "Screen recording of third-party news page",
+      "topic": "booth",
+      "placement": "hold",
+      "source_class": "archive",
+      "reuse": "third-party news footage, require clearance",
+      "scene_group": "V010",
+      "dimensions": [
+        1386,
+        1000
+      ],
+      "duration_s": 54.19,
+      "sample_s": [
+        4.55,
+        13.55,
+        22.59,
+        31.63,
+        40.67,
+        49.71
+      ],
+      "audio_track": true
     },
     {
       "name": "AdobeSummit2026_ Venetian_LasVegas_Apr20-23.MP4",
@@ -1324,10 +2511,31 @@
       "mime_type": "video/mp4",
       "size": "1807924",
       "path": "est/drive-library/videos-unreviewed/198M0TY9OHtsqAsPRm21FkXgq-vVr3iDD-adobesummit2026_-venetian_lasvegas_apr20-23.mp4",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "sampled_frames",
+      "usage": "Branded booth content and LED sphere integration",
       "sha256": "c9f58ddbab0392bc575b592750b651e6c675d8228b9127244104938c907b05c3",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "V011",
+      "scene": "Side view of red island transitioning to globe animation",
+      "topic": "booth",
+      "placement": "video",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "V011",
+      "dimensions": [
+        848,
+        478
+      ],
+      "duration_s": 7.97,
+      "sample_s": [
+        0.67,
+        2.0,
+        3.34,
+        4.67,
+        6.0,
+        7.33
+      ],
+      "audio_track": true
     },
     {
       "name": "AdobeSummit2026_Venetian_LasVegas_Apr20-23.MP4",
@@ -1336,10 +2544,31 @@
       "mime_type": "video/mp4",
       "size": "3570622",
       "path": "est/drive-library/videos-unreviewed/1yDl55__c-BduOUUOPi0CWmW7CI_hrqRX-adobesummit2026_venetian_lasvegas_apr20-23.mp4",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "sampled_frames",
+      "usage": "Branded booth content and LED sphere integration",
       "sha256": "b0e9985ce1d93faf60e8bbf365f8191b7a6a4a71c159ef01119f42f876d53d69",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "V012",
+      "scene": "Front view of gradient bands changing above miniature scenery",
+      "topic": "booth",
+      "placement": "video",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "V011",
+      "dimensions": [
+        848,
+        478
+      ],
+      "duration_s": 15.68,
+      "sample_s": [
+        1.32,
+        3.92,
+        6.56,
+        9.15,
+        11.79,
+        14.39
+      ],
+      "audio_track": true
     },
     {
       "name": "Equifax General Session announcing .MOV",
@@ -1348,10 +2577,31 @@
       "mime_type": "video/quicktime",
       "size": "16599110",
       "path": "est/drive-library/videos-unreviewed/1-aeQcaRbNq5q9AnFHHqo68zLjzeTuYZb-equifax-general-session-announcing-.mov",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "sampled_frames",
+      "usage": "Conference stage sightlines and presenter cues",
       "sha256": "6255ab87efb93ea2b0549ae74da337ea37d3a072916320bc6bfe940b97996ee4",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "V013",
+      "scene": "Wide dim audience view of stage sphere reveal",
+      "topic": "keynote",
+      "placement": "video",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "V013",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "duration_s": 14.87,
+      "sample_s": [
+        1.27,
+        3.73,
+        6.2,
+        8.7,
+        11.17,
+        13.64
+      ],
+      "audio_track": true
     },
     {
       "name": "Equifax_Activation_Interactice AI speaking.MOV",
@@ -1360,10 +2610,31 @@
       "mime_type": "video/quicktime",
       "size": "31966967",
       "path": "est/drive-library/videos-unreviewed/10MD5NhAxib68-3blA3m-VOdeNrEc_s5Q-equifax_activation_interactice-ai-speaking.mov",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "sampled_frames",
+      "usage": "LED sphere content mapping and display tests",
       "sha256": "bce85f6caa23c899c396915a3cfeb715f68be33ec351f5a2a624532fc7983d8b",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "V014",
+      "scene": "Backstage sphere changes from blank to red grid beside operator",
+      "topic": "demo",
+      "placement": "video",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "V014",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "duration_s": 23.61,
+      "sample_s": [
+        1.97,
+        5.93,
+        9.87,
+        13.8,
+        17.74,
+        21.68
+      ],
+      "audio_track": true
     },
     {
       "name": "Fontainebleau_LIV_Christmas party3.mp4",
@@ -1372,10 +2643,31 @@
       "mime_type": "video/mp4",
       "size": "16365562",
       "path": "est/drive-library/videos-unreviewed/1aexxeqW2fJWmjpFnRqXm0RMvZhVkBkfN-fontainebleau_liv_christmas-party3.mp4",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "sampled_frames",
+      "usage": "Holiday gala staging and coordinated LED walls",
       "sha256": "7b41cb27e0566323eced29b58dc517279ddc7c975a0d7ebcf7612fef6b425cea",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "V015",
+      "scene": "Balcony pan from sphere stage across club crowd",
+      "topic": "holiday",
+      "placement": "video",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "V009",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "duration_s": 15.42,
+      "sample_s": [
+        1.3,
+        3.87,
+        6.43,
+        9.03,
+        11.6,
+        14.16
+      ],
+      "audio_track": true
     },
     {
       "name": "Dinner_Outdoor_Orlando_FIFA_Party_Apr13.MP4",
@@ -1384,10 +2676,31 @@
       "mime_type": "video/mp4",
       "size": "12852363",
       "path": "est/drive-library/videos-unreviewed/1LJziF5oT68paAs-Ypi5JX3v4YQnrwutZ-dinner_outdoor_orlando_fifa_party_apr13.mp4",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "sampled_frames",
+      "usage": "Sports activation graphics and paired displays, no outdoor rental claims",
       "sha256": "721dd922ed765306f207a3e1735bdb436a8fcd74b48bb20f46550f0ed3cb7840",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "V016",
+      "scene": "Ball graphics at evening outdoor reception",
+      "topic": "sports",
+      "placement": "video",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "V016",
+      "dimensions": [
+        478,
+        850
+      ],
+      "duration_s": 55.73,
+      "sample_s": [
+        4.65,
+        13.94,
+        23.24,
+        32.52,
+        41.82,
+        51.1
+      ],
+      "audio_track": true
     },
     {
       "name": "Fontainebleau_LIV_Christmas party2.mp4",
@@ -1396,10 +2709,31 @@
       "mime_type": "video/mp4",
       "size": "19261132",
       "path": "est/drive-library/videos-unreviewed/13BUPR3bZCz3RjGuZ_M0WAosD-iJRZVh1-fontainebleau_liv_christmas-party2.mp4",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "sampled_frames",
+      "usage": "Holiday gala staging and coordinated LED walls",
       "sha256": "33f23dba0c87863ee2b99effaa350cbab2adb01850bf25e6e8314b9380165453",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "V017",
+      "scene": "Front view of twin spheres under red holiday wall",
+      "topic": "holiday",
+      "placement": "video",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "V009",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "duration_s": 17.96,
+      "sample_s": [
+        1.5,
+        4.5,
+        7.51,
+        10.5,
+        13.49,
+        16.49
+      ],
+      "audio_track": true
     },
     {
       "name": "2_2_9Ft_Opticon_NewYork_Sep2026.mp4",
@@ -1408,10 +2742,31 @@
       "mime_type": "video/mp4",
       "size": "15159284",
       "path": "est/drive-library/videos-unreviewed/1ds3oy0FJQh4nrvVNXnydLhTPHIfaZzji-2_2_9ft_opticon_newyork_sep2026.mp4",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "sampled_frames",
+      "usage": "Trade show traffic, viewing angles and booth placement",
       "sha256": "7de44ae35e4d0fab391532a50316f9a063e293c714cd7344530c2af270ce9b18",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "V018",
+      "scene": "Approach from seating area toward bright aisle sphere",
+      "topic": "expo",
+      "placement": "video",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "V018",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "duration_s": 13.89,
+      "sample_s": [
+        1.19,
+        3.5,
+        5.8,
+        8.13,
+        10.43,
+        12.76
+      ],
+      "audio_track": true
     },
     {
       "name": "Copy of 2_2_Opticon_NewYork_Sep2026.mp4",
@@ -1420,10 +2775,32 @@
       "mime_type": "video/mp4",
       "size": "15159284",
       "path": "est/drive-library/videos-unreviewed/1RwhEK99aUrIXQVdG7Izzw40O8_Cn9STr-copy-of-2_2_opticon_newyork_sep2026.mp4",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "sampled_frames",
+      "usage": "Trade show traffic, viewing angles and booth placement",
       "sha256": "7de44ae35e4d0fab391532a50316f9a063e293c714cd7344530c2af270ce9b18",
-      "status": "downloaded"
+      "status": "downloaded",
+      "duplicate_of": "V018",
+      "media_id": "V019",
+      "scene": "Approach from seating area toward bright aisle sphere",
+      "topic": "expo",
+      "placement": "skip",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "V018",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "duration_s": 13.89,
+      "sample_s": [
+        1.19,
+        3.5,
+        5.8,
+        8.13,
+        10.43,
+        12.76
+      ],
+      "audio_track": true
     },
     {
       "name": "20260901_185151.mp4",
@@ -1432,10 +2809,31 @@
       "mime_type": "video/mp4",
       "size": "13685596",
       "path": "est/drive-library/videos-unreviewed/1sZpJmia09bXY9ViWc3JIL78U9nimAXH4-20260901_185151.mp4",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "sampled_frames",
+      "usage": "Trade show traffic, viewing angles and booth placement",
       "sha256": "56ed64e941771aa622b11d2a89b580020a01fd7327e34ff7077eaf3b9cfa3fbb",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "V020",
+      "scene": "Crowd crossing entrance in front of sphere",
+      "topic": "expo",
+      "placement": "video",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "V018",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "duration_s": 12.44,
+      "sample_s": [
+        1.07,
+        3.13,
+        5.2,
+        7.27,
+        9.33,
+        11.43
+      ],
+      "audio_track": true
     },
     {
       "name": "20260901_185423.mp4",
@@ -1444,10 +2842,31 @@
       "mime_type": "video/mp4",
       "size": "24094119",
       "path": "est/drive-library/videos-unreviewed/1aA5Lre_PRMSTaNGn2sbz0YPs8ZAmIX1P-20260901_185423.mp4",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "sampled_frames",
+      "usage": "Trade show traffic, viewing angles and booth placement",
       "sha256": "52352d86626c39a75bd76204029fe1376d0f33e9b3d05d117e67a41d0afb4128",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "V021",
+      "scene": "Color cycle seen from behind aisle fixtures",
+      "topic": "expo",
+      "placement": "video",
+      "source_class": "archive",
+      "reuse": "reuse after provenance check",
+      "scene_group": "V018",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "duration_s": 21.97,
+      "sample_s": [
+        1.86,
+        5.5,
+        9.16,
+        12.83,
+        16.49,
+        20.16
+      ],
+      "audio_track": true
     },
     {
       "name": "White_Base_Cosmic_Sphere.mp4",
@@ -1456,10 +2875,31 @@
       "mime_type": "video/mp4",
       "size": "1746551",
       "path": "est/drive-library/videos-unreviewed/1-PBxfCbUoRH3JIE7kuPDDg2-pq3iBjsv-white_base_cosmic_sphere.mp4",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "sampled_frames",
+      "usage": "LED sphere content mapping and display tests",
       "sha256": "bcccae4db206b69125138ce38501184f233bd7b5b330154ca3593db34850dd10",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "V022",
+      "scene": "Cosmic sphere within decorative ring on pedestal",
+      "topic": "demo",
+      "placement": "video",
+      "source_class": "supplier",
+      "reuse": "manufacturer demo only, verify attribution",
+      "scene_group": "V022",
+      "dimensions": [
+        960,
+        544
+      ],
+      "duration_s": 10.97,
+      "sample_s": [
+        0.93,
+        2.77,
+        4.6,
+        6.4,
+        8.23,
+        10.07
+      ],
+      "audio_track": true
     },
     {
       "name": "Hanging_Sphere.mp4",
@@ -1468,10 +2908,31 @@
       "mime_type": "video/mp4",
       "size": "1113659",
       "path": "est/drive-library/videos-unreviewed/1QCNB0BDB5OTZh5C-yBJ5qJhoZ5q7Dt4B-hanging_sphere.mp4",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "sampled_frames",
+      "usage": "Immersive staging and multi-surface visual design",
       "sha256": "aa1199c14929a4ccb4f44ab3f229477385913d8a59fd1adaeda7790e7e2b5f6e",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "V023",
+      "scene": "Suspended blue globe transitions to abstract graphics",
+      "topic": "immersive",
+      "placement": "video",
+      "source_class": "supplier",
+      "reuse": "manufacturer demo only, verify attribution",
+      "scene_group": "V023",
+      "dimensions": [
+        960,
+        544
+      ],
+      "duration_s": 6.88,
+      "sample_s": [
+        0.58,
+        1.73,
+        2.88,
+        4.04,
+        5.19,
+        6.34
+      ],
+      "audio_track": true
     },
     {
       "name": "Night_Club.mp4",
@@ -1480,10 +2941,31 @@
       "mime_type": "video/mp4",
       "size": "4219450",
       "path": "est/drive-library/videos-unreviewed/177OLFlA42vMEeUoZ3HYPYaakriGioZo9-night_club.mp4",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "sampled_frames",
+      "usage": "Live AV production, lighting and camera positions",
       "sha256": "7a8f0140d297805596b674f3cfc6642d843d88188f25c3619f1c1edf2f5fc7ab",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "V024",
+      "scene": "Overhead club sphere with moving beams",
+      "topic": "production",
+      "placement": "video",
+      "source_class": "supplier",
+      "reuse": "manufacturer demo only, verify attribution",
+      "scene_group": "V024",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "duration_s": 17.77,
+      "sample_s": [
+        1.5,
+        4.47,
+        7.43,
+        10.37,
+        13.33,
+        16.3
+      ],
+      "audio_track": true
     },
     {
       "name": "column_Lava.mp4",
@@ -1492,10 +2974,31 @@
       "mime_type": "video/mp4",
       "size": "5301031",
       "path": "est/drive-library/videos-unreviewed/1ARjCc2qKt_9p4drEfV8diA1Knpqmo9G2-column_lava.mp4",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "sampled_frames",
+      "usage": "LED sphere content mapping and display tests",
       "sha256": "24d16f0f0fb2c98531f66989fb9fe510c4280b1b4bfdaf2d3b5140a0f63a0275",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "V025",
+      "scene": "Fiery sphere changes to blue in bright lobby",
+      "topic": "demo",
+      "placement": "video",
+      "source_class": "supplier",
+      "reuse": "manufacturer demo only, verify attribution",
+      "scene_group": "V025",
+      "dimensions": [
+        960,
+        544
+      ],
+      "duration_s": 35.22,
+      "sample_s": [
+        2.96,
+        8.83,
+        14.69,
+        20.56,
+        26.42,
+        32.28
+      ],
+      "audio_track": true
     },
     {
       "name": "Integrated-Broadcast.mp4",
@@ -1504,10 +3007,31 @@
       "mime_type": "video/mp4",
       "size": "5031794",
       "path": "est/drive-library/videos-unreviewed/14mMk83QhETncXQhQJi9yADotzqBAPlUB-integrated-broadcast.mp4",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "sampled_frames",
+      "usage": "Branded booth content and LED sphere integration",
       "sha256": "5b858a3b798eb66893bf4c9f55959657faa4cb36795d0d6f3b98de4b3b92427f",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "V026",
+      "scene": "Screen content on sphere beneath blue arch",
+      "topic": "booth",
+      "placement": "video",
+      "source_class": "supplier",
+      "reuse": "manufacturer demo only, verify attribution",
+      "scene_group": "V026",
+      "dimensions": [
+        1280,
+        576
+      ],
+      "duration_s": 22.08,
+      "sample_s": [
+        1.86,
+        5.55,
+        9.21,
+        12.9,
+        16.59,
+        20.28
+      ],
+      "audio_track": true
     },
     {
       "name": "Concert.mp4",
@@ -1516,10 +3040,31 @@
       "mime_type": "video/mp4",
       "size": "4937146",
       "path": "est/drive-library/videos-unreviewed/1nn_9ne2inXpgUQWRfPcKtjLUl6ax4CaL-concert.mp4",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "sampled_frames",
+      "usage": "Live AV production, lighting and camera positions",
       "sha256": "fcae90509f9426a8932495411818e5f21d80572228c27a75aaac2c6d06f9a178",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "V027",
+      "scene": "Concert rig lighting cues around suspended sphere",
+      "topic": "production",
+      "placement": "video",
+      "source_class": "supplier",
+      "reuse": "manufacturer demo only, verify attribution",
+      "scene_group": "V027",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "duration_s": 30.0,
+      "sample_s": [
+        2.55,
+        7.55,
+        12.55,
+        17.52,
+        22.52,
+        27.52
+      ],
+      "audio_track": true
     },
     {
       "name": "Globe.mp4",
@@ -1528,10 +3073,31 @@
       "mime_type": "video/mp4",
       "size": "6908359",
       "path": "est/drive-library/videos-unreviewed/1F7cs5VZsWWJuqLd8f-bV7oxN2uJJSuTi-globe.mp4",
-      "visual_review": "pending",
-      "usage": "not assessed",
+      "visual_review": "sampled_frames",
+      "usage": "LED sphere content mapping and display tests",
       "sha256": "5619210b938627df506e219a29e29a143cfd621c0649129b442d680e76d60e8d",
-      "status": "downloaded"
+      "status": "downloaded",
+      "media_id": "V028",
+      "scene": "Earth animation on floor display in dark gallery",
+      "topic": "demo",
+      "placement": "video",
+      "source_class": "supplier",
+      "reuse": "manufacturer demo only, verify attribution",
+      "scene_group": "V028",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "duration_s": 15.48,
+      "sample_s": [
+        1.31,
+        3.93,
+        6.48,
+        9.04,
+        11.62,
+        14.24
+      ],
+      "audio_track": true
     }
   ]
 }

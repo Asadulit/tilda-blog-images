@@ -1,0 +1,230 @@
+{
+ "topic": "Trade show traffic, viewing angles and booth placement",
+ "rules": "Visual shortlist only. Review selected source, rights, crop and any audio before use. Never infer client, specifications or outdoor availability. Rotate scene groups. Skip duplicates. Check concept-usage.json including historical gaps, never reuse a concept or its variants. Two oversized videos excluded.",
+ "columns": [
+  "id",
+  "placement",
+  "class",
+  "scene_group",
+  "scene",
+  "path"
+ ],
+ "items": [
+  [
+   "I011",
+   "body",
+   "archive",
+   "I011",
+   "Red sphere seen down bright exhibit aisle",
+   "est/drive-library/past-events-opticon/1vH_y4a3Sbm9DlMn95cuUqNHkc9qOWAU9-20260831_150051.jpg"
+  ],
+  [
+   "I012",
+   "body",
+   "archive",
+   "I012",
+   "Dark logo sphere with visitors crossing",
+   "est/drive-library/past-events-opticon/1liu4RPlZ8KKTF-a6L27p1OBU43eMv8da-20260831_150049.jpg"
+  ],
+  [
+   "I013",
+   "hero/body",
+   "archive",
+   "I013",
+   "Wide entrance with pale sphere and foot traffic",
+   "est/drive-library/past-events-opticon/1A0_6ihbnLNPhaXJPSfsL1qp1uIoQR3zJ-20260901_082428.jpg"
+  ],
+  [
+   "I014",
+   "body",
+   "archive",
+   "I014",
+   "Blue floor sphere against red booth wall",
+   "est/drive-library/real-sphere-photos/1JIOLYeH_C4p1C7ZVqv2_dGsZ_Rpus8Og-photo_2026-11-04-18.40.17.jpeg"
+  ],
+  [
+   "I015",
+   "body",
+   "archive",
+   "I015",
+   "Orange stand with circular sign and suspended display",
+   "est/drive-library/real-sphere-photos/1NHfP85hVO3sFPzTPzQAEA26JEdw2_aHA-photo_2026-11-04-18.39.42.jpeg"
+  ],
+  [
+   "I016",
+   "skip",
+   "archive",
+   "I015",
+   "Orange stand with circular sign and suspended display",
+   "est/drive-library/real-sphere-photos/1sltXIk8w-kAjzBdBhPw21_ckdPt_HhwL-photo_2026-11-04-18.37.01.jpeg"
+  ],
+  [
+   "I017",
+   "body",
+   "archive",
+   "I015",
+   "Wide cross aisle approach to orange booth",
+   "est/drive-library/real-sphere-photos/13VbEGIKWX5LQ36gHyzTmh_zm_iRhYiHe-photo_2026-11-04-18.36.56.jpeg"
+  ],
+  [
+   "I019",
+   "skip",
+   "archive",
+   "I011",
+   "Red sphere seen down bright exhibit aisle",
+   "est/drive-library/real-sphere-photos/1KWrLcBMVAwQKp78OwEmBplmXNSI7mUTj-20260831_150051.jpg"
+  ],
+  [
+   "I020",
+   "skip",
+   "archive",
+   "I012",
+   "Dark logo sphere with visitors crossing",
+   "est/drive-library/real-sphere-photos/1S0DqcOKI26Z6L05VJdJ0dXCEYcwBJ4ta-20260831_150049.jpg"
+  ],
+  [
+   "I021",
+   "skip",
+   "archive",
+   "I013",
+   "Wide entrance with pale sphere and foot traffic",
+   "est/drive-library/real-sphere-photos/15icYkaua5nj2A-eg0ifRjQEwi9a9D6on-20260901_082428.jpg"
+  ],
+  [
+   "I066",
+   "body",
+   "concept",
+   "I066",
+   "Faces spanning a large sphere in crowded booth",
+   "est/drive-library/concept-library/1DBQtehIpilvGNtU-rJervCxBp1dovtlM-image-6239.jpg"
+  ],
+  [
+   "I068",
+   "hero/body",
+   "concept",
+   "I068",
+   "High view of central island and booths",
+   "est/drive-library/concept-library/13apVl3YCfB-teWos6axzFTDdVpk5RniA-gemini_generated_image_nn1tbxnn1tbxnn1t-1.jpg"
+  ],
+  [
+   "I069",
+   "body",
+   "concept",
+   "I069",
+   "Audience close to reflective sphere",
+   "est/drive-library/concept-library/1_JPH4B6WeQB1guAKpIOmfpMqyGV4cCjS-image-6432.jpg"
+  ],
+  [
+   "I070",
+   "body",
+   "concept",
+   "I070",
+   "Logo sphere within truss frame",
+   "est/drive-library/concept-library/1kfMbKzJFrxlWt1egkDET-h2icefr8TZO-image-702.jpg"
+  ],
+  [
+   "I076",
+   "hero/body",
+   "concept",
+   "I076",
+   "Orange sphere surrounded by aisle traffic",
+   "est/drive-library/concept-library/1Gww4fk4AyUPhH2MJcHJixF2CrC1Wsdz4-rectangle-225.jpg"
+  ],
+  [
+   "I078",
+   "body",
+   "concept",
+   "I078",
+   "Visitor reaches toward sphere surface",
+   "est/drive-library/concept-library/1D_GAC4H8baYm2AcnS6ppPbtVwJ_cPVzg-rectangle-223.jpg"
+  ],
+  [
+   "I082",
+   "body",
+   "concept",
+   "I076",
+   "Blue sphere surrounded by exhibition crowd",
+   "est/drive-library/concept-library/1y6Ko1UQXQt_URORScviwf3CNzl5tSRaF-image-548.png"
+  ],
+  [
+   "I084",
+   "hold",
+   "ad",
+   "I076",
+   "Orange sphere brand recall campaign",
+   "est/drive-library/concept-library-ads/1C1Z_knNbm9v9q06toY7GHnwmZa0-O7su-5.png"
+  ],
+  [
+   "I085",
+   "hold",
+   "ad",
+   "I085",
+   "Colorful sphere campaign",
+   "est/drive-library/concept-library-ads/1fOP0DWjCSrhekNN-FkjMgBikAx_kLdas-6.png"
+  ],
+  [
+   "I087",
+   "hold",
+   "ad",
+   "I087",
+   "Visitor engagement campaign",
+   "est/drive-library/concept-library-ads/1tj7a8xSxZXLbMTkrjhHTTy4yW_N8ifFC-8.png"
+  ],
+  [
+   "I090",
+   "hold",
+   "ad",
+   "I078",
+   "Close interaction campaign",
+   "est/drive-library/concept-library-ads/1HhdUcf_YejndOA8niwvkBYH8rQCf8HzS-2.png"
+  ],
+  [
+   "V002",
+   "video",
+   "archive",
+   "V002",
+   "City and attendee montage with aisle sphere and end card",
+   "est/drive-library/videos-unreviewed/1oQIBBx7uuAZNDPFpJnV33Ih7OnuoWZ0G-6_3_9ft_ny_opticon_aug2026.mp4"
+  ],
+  [
+   "V003",
+   "video",
+   "archive",
+   "V002",
+   "Color changes and face graphics amid crowd with sales end card",
+   "est/drive-library/videos-unreviewed/1yFG_lZABAD7WqBNTNGyCk6Vg1W_fwJeg-2_1_9ft_ny_opticon_aug2026.mp4"
+  ],
+  [
+   "V018",
+   "video",
+   "archive",
+   "V018",
+   "Approach from seating area toward bright aisle sphere",
+   "est/drive-library/videos-unreviewed/1ds3oy0FJQh4nrvVNXnydLhTPHIfaZzji-2_2_9ft_opticon_newyork_sep2026.mp4"
+  ],
+  [
+   "V019",
+   "skip",
+   "archive",
+   "V018",
+   "Approach from seating area toward bright aisle sphere",
+   "est/drive-library/videos-unreviewed/1RwhEK99aUrIXQVdG7Izzw40O8_Cn9STr-copy-of-2_2_opticon_newyork_sep2026.mp4"
+  ],
+  [
+   "V020",
+   "video",
+   "archive",
+   "V018",
+   "Crowd crossing entrance in front of sphere",
+   "est/drive-library/videos-unreviewed/1sZpJmia09bXY9ViWc3JIL78U9nimAXH4-20260901_185151.mp4"
+  ],
+  [
+   "V021",
+   "video",
+   "archive",
+   "V018",
+   "Color cycle seen from behind aisle fixtures",
+   "est/drive-library/videos-unreviewed/1aA5Lre_PRMSTaNGn2sbz0YPs8ZAmIX1P-20260901_185423.mp4"
+  ]
+ ]
+}

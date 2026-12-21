@@ -1,0 +1,102 @@
+{
+ "topic": "Branded booth content and LED sphere integration",
+ "rules": "Visual shortlist only. Review selected source, rights, crop and any audio before use. Never infer client, specifications or outdoor availability. Rotate scene groups. Skip duplicates. Check concept-usage.json including historical gaps, never reuse a concept or its variants. Two oversized videos excluded.",
+ "columns": [
+  "id",
+  "placement",
+  "class",
+  "scene_group",
+  "scene",
+  "path"
+ ],
+ "items": [
+  [
+   "I028",
+   "body",
+   "archive",
+   "I028",
+   "Close view of multicolor sphere on red island",
+   "est/drive-library/real-sphere-photos/1hh9Oe4wyX2Xd1hXRWZMPUcyj7fpIWS0Q-20260418_163409.jpg"
+  ],
+  [
+   "I029",
+   "body",
+   "archive",
+   "I028",
+   "Blue sphere under round overhead sign",
+   "est/drive-library/real-sphere-photos/1xlOgoDw3-A6QJgLhAmLeZ0YmMaZpOzxD-20260420_085647.jpg"
+  ],
+  [
+   "I030",
+   "body",
+   "archive",
+   "I028",
+   "Red sphere under round overhead sign",
+   "est/drive-library/real-sphere-photos/1UvPj4jQ6RTSdofdZixcEDmHhCxyzXq7c-20260420_085641.jpg"
+  ],
+  [
+   "I031",
+   "body",
+   "archive",
+   "I028",
+   "Pink graphic on island display with visitors",
+   "est/drive-library/real-sphere-photos/1NiutcTuZXUCc7ImynghKc5huY49aOP3L-20260420_084704.jpg"
+  ],
+  [
+   "I060",
+   "hero/body",
+   "concept",
+   "I060",
+   "Branded sphere and rectangular wall beside aisle",
+   "est/drive-library/concept-library/1aquXY8wybzDhYlE0fzO9x3pNvoRs3Csg-rectangle-2240.jpg"
+  ],
+  [
+   "I073",
+   "body",
+   "concept",
+   "I073",
+   "Suspended logo sphere over reception counter",
+   "est/drive-library/concept-library/111SRVJOrgiZ00X8ys52ejyUJIn82QbwY-image-639.jpg"
+  ],
+  [
+   "V006",
+   "video",
+   "archive",
+   "V006",
+   "Red island walkthrough and animated sphere with editorial inserts",
+   "est/drive-library/videos-unreviewed/1klwwWSfOLzJXn_aIU1Z1Sy8UpyU8KgZB-1_5ft_adobe-summit-2026_final.mp4"
+  ],
+  [
+   "V010",
+   "hold",
+   "archive",
+   "V010",
+   "Screen recording of third-party news page",
+   "est/drive-library/videos-unreviewed/1W8lPUp3yyfdsdr-rgBCPlWj48_0MfPIl-adobe_cnbc_sphere.mov"
+  ],
+  [
+   "V011",
+   "video",
+   "archive",
+   "V011",
+   "Side view of red island transitioning to globe animation",
+   "est/drive-library/videos-unreviewed/198M0TY9OHtsqAsPRm21FkXgq-vVr3iDD-adobesummit2026_-venetian_lasvegas_apr20-23.mp4"
+  ],
+  [
+   "V012",
+   "video",
+   "archive",
+   "V011",
+   "Front view of gradient bands changing above miniature scenery",
+   "est/drive-library/videos-unreviewed/1yDl55__c-BduOUUOPi0CWmW7CI_hrqRX-adobesummit2026_venetian_lasvegas_apr20-23.mp4"
+  ],
+  [
+   "V026",
+   "video",
+   "supplier",
+   "V026",
+   "Screen content on sphere beneath blue arch",
+   "est/drive-library/videos-unreviewed/14mMk83QhETncXQhQJi9yADotzqBAPlUB-integrated-broadcast.mp4"
+  ]
+ ]
+}

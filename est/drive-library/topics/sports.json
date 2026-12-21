@@ -1,0 +1,62 @@
+{
+ "topic": "Sports activation graphics and paired displays, no outdoor rental claims",
+ "rules": "Visual shortlist only. Review selected source, rights, crop and any audio before use. Never infer client, specifications or outdoor availability. Rotate scene groups. Skip duplicates. Check concept-usage.json including historical gaps, never reuse a concept or its variants. Two oversized videos excluded.",
+ "columns": [
+  "id",
+  "placement",
+  "class",
+  "scene_group",
+  "scene",
+  "path"
+ ],
+ "items": [
+  [
+   "I024",
+   "hero/body",
+   "archive",
+   "I024",
+   "Outdoor evening reception with guests and illuminated display",
+   "est/drive-library/real-sphere-photos/1RC6N07KDAFz0LKMWMWwdjTuS2LfSTq0w-e5a879c3-88b0-44f5-91de-006de517b577-1-.jpg"
+  ],
+  [
+   "I025",
+   "hero/body",
+   "archive",
+   "I025",
+   "Daytime lawn with dark spheres before show",
+   "est/drive-library/real-sphere-photos/1w1F3Kd5yYgCpKtdhQhNgq7Q_r-G9tgVA-8b3afb39-9fc7-4e7d-b305-0396b779eb45-1-.jpg"
+  ],
+  [
+   "I026",
+   "hero/body",
+   "archive",
+   "I026",
+   "Two colorful ball displays frame reception walkway",
+   "est/drive-library/real-sphere-photos/1k2SxOG02a1gYGTfIVLPxjq38i0EtiQ4V-4f0b273f-2c7e-4f50-a86e-6b9bfabdaac0.jpg"
+  ],
+  [
+   "I027",
+   "hero/body",
+   "archive",
+   "I027",
+   "Dusk crowd and distant ball display",
+   "est/drive-library/real-sphere-photos/1xrjr5HTkZX1vPWIwDcrfmJ-vTz8JdUDA-c5d45b3e-2dd0-4d33-b009-21d05494fbb5.jpg"
+  ],
+  [
+   "V004",
+   "video",
+   "archive",
+   "V004",
+   "Transport and setup montage ending in illuminated ball displays",
+   "est/drive-library/videos-unreviewed/1tk-aRsWnoBWxT7Yh1AYLChqcOXOran5d-3_bundle_5ft_4ft_walkme-app_fifa-party-in-orlando_final-.mp4"
+  ],
+  [
+   "V016",
+   "video",
+   "archive",
+   "V016",
+   "Ball graphics at evening outdoor reception",
+   "est/drive-library/videos-unreviewed/1LJziF5oT68paAs-Ypi5JX3v4YQnrwutZ-dinner_outdoor_orlando_fifa_party_apr13.mp4"
+  ]
+ ]
+}

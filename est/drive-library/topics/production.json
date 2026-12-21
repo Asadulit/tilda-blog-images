@@ -1,0 +1,142 @@
+{
+ "topic": "Live AV production, lighting and camera positions",
+ "rules": "Visual shortlist only. Review selected source, rights, crop and any audio before use. Never infer client, specifications or outdoor availability. Rotate scene groups. Skip duplicates. Check concept-usage.json including historical gaps, never reuse a concept or its variants. Two oversized videos excluded.",
+ "columns": [
+  "id",
+  "placement",
+  "class",
+  "scene_group",
+  "scene",
+  "path"
+ ],
+ "items": [
+  [
+   "I005",
+   "body",
+   "archive",
+   "I005",
+   "Stage truss and amber beams above a red screen",
+   "est/drive-library/past-events/1L5GAuuAHcbYk3LmJPbYhOJ24fC48b-sZ-copy-of-7c10ab61-afc7-447b-bd98-a92046192dd6.heic"
+  ],
+  [
+   "I006",
+   "body",
+   "archive",
+   "I006",
+   "Vertical view of spotlight beams and screens",
+   "est/drive-library/past-events/1cLs3aCwqtwqHUiUrzvApcYYBqcFScBON-copy-of-equifax-ews-2026-day2-4.jpg"
+  ],
+  [
+   "I032",
+   "skip",
+   "archive",
+   "I005",
+   "Stage truss and amber beams above a red screen",
+   "est/drive-library/real-sphere-photos/1GaTYmS_6ZqDcJCo27C3bBIgt7tofPWnI-7c10ab61-afc7-447b-bd98-a92046192dd6.heic"
+  ],
+  [
+   "I033",
+   "body",
+   "archive",
+   "I033",
+   "Audience angle on blue stage beams and red sphere",
+   "est/drive-library/real-sphere-photos/1XdG9kr5RJMefKOOJE1POf3IP0_-IMLIm-b456f1e0-627f-4a06-876f-8c7e1d20d8bc.heic"
+  ],
+  [
+   "I047",
+   "hero/body",
+   "concept",
+   "I047",
+   "Floor stage light facing performers",
+   "est/drive-library/concept-library/1LWqwGnZbZ8cMZf2fQqvYq2RuxwLbhsZY-image-728.jpg"
+  ],
+  [
+   "I048",
+   "body",
+   "concept",
+   "I048",
+   "Mixing consoles overlooking concert",
+   "est/drive-library/concept-library/1Hae19YDBisZDY_Aotxu7KRJeI-IjAWUA-image-729.jpg"
+  ],
+  [
+   "I049",
+   "body",
+   "concept",
+   "I049",
+   "Handheld microphone facing empty seats",
+   "est/drive-library/concept-library/10j49JQeV-jgD7YgJlEo-2IeiMsz3k_ZE-image-725.jpg"
+  ],
+  [
+   "I062",
+   "body",
+   "concept",
+   "I062",
+   "Road cases and crew facing ballroom wall",
+   "est/drive-library/concept-library/1izEfpAfX0N-9oeOgrg3AU2cZBel5COkE-image-699.jpg"
+  ],
+  [
+   "I077",
+   "body",
+   "concept",
+   "I077",
+   "Purple sphere beside stage performer",
+   "est/drive-library/concept-library/1SnPQ-SJV-M8ZeCzJAJk8LCJCxLz9LtX8-rectangle-224.jpg"
+  ],
+  [
+   "I079",
+   "body",
+   "concept",
+   "I079",
+   "Phone filming sphere above crowd",
+   "est/drive-library/concept-library/1jFQi9mmRj_knBOmbl5ojM8dLyd1AOxgC-rectangle-222.jpg"
+  ],
+  [
+   "I080",
+   "body",
+   "concept",
+   "I080",
+   "High view of central stage with sphere",
+   "est/drive-library/concept-library/1xp1LTmLkGigzqGEzJSJG_53unyfo2adC-image-570.jpg"
+  ],
+  [
+   "I083",
+   "hold",
+   "ad",
+   "I079",
+   "Phone capture campaign",
+   "est/drive-library/concept-library-ads/1eAVLIR5SiYSeOZcFEHzumVXr5Vv17WzM-3.png"
+  ],
+  [
+   "I089",
+   "hold",
+   "ad",
+   "I080",
+   "Arena crowd campaign",
+   "est/drive-library/concept-library-ads/1OF6tUejuEY5kGdVcM2KkGASzNAeaOzat-4.png"
+  ],
+  [
+   "I092",
+   "hold",
+   "ad",
+   "I077",
+   "Stage performer campaign",
+   "est/drive-library/concept-library-ads/1i8ob613IPZx09P-uTpGHxwvA6JcJccLg-9.png"
+  ],
+  [
+   "V024",
+   "video",
+   "supplier",
+   "V024",
+   "Overhead club sphere with moving beams",
+   "est/drive-library/videos-unreviewed/177OLFlA42vMEeUoZ3HYPYaakriGioZo9-night_club.mp4"
+  ],
+  [
+   "V027",
+   "video",
+   "supplier",
+   "V027",
+   "Concert rig lighting cues around suspended sphere",
+   "est/drive-library/videos-unreviewed/1nn_9ne2inXpgUQWRfPcKtjLUl6ax4CaL-concert.mp4"
+  ]
+ ]
+}

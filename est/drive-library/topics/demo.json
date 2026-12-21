@@ -1,0 +1,86 @@
+{
+ "topic": "LED sphere content mapping and display tests",
+ "rules": "Visual shortlist only. Review selected source, rights, crop and any audio before use. Never infer client, specifications or outdoor availability. Rotate scene groups. Skip duplicates. Check concept-usage.json including historical gaps, never reuse a concept or its variants. Two oversized videos excluded.",
+ "columns": [
+  "id",
+  "placement",
+  "class",
+  "scene_group",
+  "scene",
+  "path"
+ ],
+ "items": [
+  [
+   "I036",
+   "body",
+   "archive",
+   "I036",
+   "Globe and soccer graphics on multiple staged spheres",
+   "est/drive-library/real-sphere-photos/1J1ENWhnY6PbGpEe9wlhy1uaQQVrCD09a-img_4199.jpg"
+  ],
+  [
+   "I037",
+   "body",
+   "archive",
+   "I037",
+   "People beside multiple sports and globe displays",
+   "est/drive-library/real-sphere-photos/1tzEMxd0N3lWmFCxKk0v5r4l1bvHz0mqc-img_4185.jpg"
+  ],
+  [
+   "I038",
+   "body",
+   "archive",
+   "I038",
+   "Wide workshop line of sports displays",
+   "est/drive-library/real-sphere-photos/1_ziE93FGm0WbqKZHthbMdB6FA8zwhI_X-img_4196.jpg"
+  ],
+  [
+   "I061",
+   "hero/body",
+   "concept",
+   "I061",
+   "Person between two soccer displays",
+   "est/drive-library/concept-library/1nOlAov6EDE_rxAUmjB8YQ1wCgQyrLwg1-rectangle-240.jpg"
+  ],
+  [
+   "I065",
+   "hero/body",
+   "concept",
+   "I065",
+   "Staff portrait with dark sphere",
+   "est/drive-library/concept-library/1qRbQeG5ShZpGbp0ZVfAwt_VCmjrnLrl7-image-701.jpg"
+  ],
+  [
+   "V014",
+   "video",
+   "archive",
+   "V014",
+   "Backstage sphere changes from blank to red grid beside operator",
+   "est/drive-library/videos-unreviewed/10MD5NhAxib68-3blA3m-VOdeNrEc_s5Q-equifax_activation_interactice-ai-speaking.mov"
+  ],
+  [
+   "V022",
+   "video",
+   "supplier",
+   "V022",
+   "Cosmic sphere within decorative ring on pedestal",
+   "est/drive-library/videos-unreviewed/1-PBxfCbUoRH3JIE7kuPDDg2-pq3iBjsv-white_base_cosmic_sphere.mp4"
+  ],
+  [
+   "V025",
+   "video",
+   "supplier",
+   "V025",
+   "Fiery sphere changes to blue in bright lobby",
+   "est/drive-library/videos-unreviewed/1ARjCc2qKt_9p4drEfV8diA1Knpqmo9G2-column_lava.mp4"
+  ],
+  [
+   "V028",
+   "video",
+   "supplier",
+   "V028",
+   "Earth animation on floor display in dark gallery",
+   "est/drive-library/videos-unreviewed/1F7cs5VZsWWJuqLd8f-bV7oxN2uJJSuTi-globe.mp4"
+  ]
+ ]
+}

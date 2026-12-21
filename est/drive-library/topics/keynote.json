@@ -1,0 +1,158 @@
+{
+ "topic": "Conference stage sightlines and presenter cues",
+ "rules": "Visual shortlist only. Review selected source, rights, crop and any audio before use. Never infer client, specifications or outdoor availability. Rotate scene groups. Skip duplicates. Check concept-usage.json including historical gaps, never reuse a concept or its variants. Two oversized videos excluded.",
+ "columns": [
+  "id",
+  "placement",
+  "class",
+  "scene_group",
+  "scene",
+  "path"
+ ],
+ "items": [
+  [
+   "I001",
+   "body",
+   "archive",
+   "I001",
+   "Blue ballroom with side screens and central sphere before seating fills",
+   "est/drive-library/past-events/1LdzuFX-3p_E5uFD4S6wRJE-07aPyfhYO-la28_olympics_setup_.jpeg"
+  ],
+  [
+   "I003",
+   "body",
+   "archive",
+   "I003",
+   "Team portrait around a white logo sphere",
+   "est/drive-library/past-events/1G1SjFRoDKKZK8amA-r-aNh7S5uDVa-mb-copy-of-equifax-ews-2026-day2-58.jpg"
+  ],
+  [
+   "I004",
+   "hero/body",
+   "archive",
+   "I004",
+   "Two presenters flank sphere with grid graphics",
+   "est/drive-library/past-events/1JwNgielhUQA-l_ThWchG0Rb8StM84JZX-copy-of-equifax-ews-2026-day1-95.jpg"
+  ],
+  [
+   "I018",
+   "skip",
+   "archive",
+   "I001",
+   "Blue ballroom with side screens and central sphere before seating fills",
+   "est/drive-library/real-sphere-photos/1aGkXwwopML8XrLi7B_nLnrltUQcOHG2v-la28_olympics_setup_.jpeg"
+  ],
+  [
+   "I034",
+   "skip",
+   "archive",
+   "I004",
+   "Two presenters flank sphere with grid graphics",
+   "est/drive-library/real-sphere-photos/1p6-SE_fGpI-pujJVaLGWUeNwHXNFpVeZ-equifax-ews-2026-day1-95.jpg"
+  ],
+  [
+   "I035",
+   "hero/body",
+   "archive",
+   "I035",
+   "Presenter points to text on black sphere",
+   "est/drive-library/real-sphere-photos/1moBAZVOTgmLAA-lRCwPlzgfyaEwy7hpi-equifax-ews-2026-day1-102.jpg"
+  ],
+  [
+   "I050",
+   "hero/body",
+   "concept",
+   "I050",
+   "Blue stage with vertical panels and central sphere",
+   "est/drive-library/concept-library/1VpBrpQg8aET_Pj9hqcg32pkAT3cQl9iO-rectangle-409.jpg"
+  ],
+  [
+   "I052",
+   "body",
+   "concept",
+   "I052",
+   "Speaker framed by angled panels",
+   "est/drive-library/concept-library/1LYP_Qx02msPUeb6iSdn5TUdC9pqE09z2-image-723540.jpg"
+  ],
+  [
+   "I063",
+   "hero/body",
+   "concept",
+   "I063",
+   "Seated audience facing sphere and curved panels",
+   "est/drive-library/concept-library/1Se4KM37Lcv2lTOjrNbBcWWRmNfv5PS95-rectangle-394.jpg"
+  ],
+  [
+   "I064",
+   "hero/body",
+   "concept",
+   "I063",
+   "Seated audience facing sphere and curved panels",
+   "est/drive-library/concept-library/1imbKB8ZWvUPACyBvdrtdryiRWT2uYwPy-rectangle-393.jpg"
+  ],
+  [
+   "I074",
+   "body",
+   "concept",
+   "I074",
+   "Blue suspended globe over audience",
+   "est/drive-library/concept-library/1McW3mG3R7QtHi98SrYigRZyEC7NUk6gm-rectangle-227.jpg"
+  ],
+  [
+   "I075",
+   "body",
+   "concept",
+   "I075",
+   "Bright auditorium with sphere and wide wall",
+   "est/drive-library/concept-library/1FitjBe6xNZswSKtTAg8P91_kMNtIEKtC-rectangle-228.jpg"
+  ],
+  [
+   "I086",
+   "hold",
+   "ad",
+   "I075",
+   "Auditorium campaign",
+   "est/drive-library/concept-library-ads/1BuRSXWh6LYniKHQ5H5a2bugbxungir3Y-7.png"
+  ],
+  [
+   "I088",
+   "hold",
+   "ad",
+   "I074",
+   "Suspended globe creative",
+   "est/drive-library/concept-library-ads/1btygMkc22t0jDiYC6sBlNWxdxbSkoeZh-1-1-.png"
+  ],
+  [
+   "I091",
+   "hold",
+   "ad",
+   "I074",
+   "Globe engagement campaign",
+   "est/drive-library/concept-library-ads/169yBjedRl6YTz_tdddIwfb6NEnTgFWQw-1.png"
+  ],
+  [
+   "V001",
+   "video",
+   "archive",
+   "V001",
+   "Changing sphere content between vertical screens with presenter",
+   "est/drive-library/videos-unreviewed/1DrY8VYQCfZd0xfnY9GAQ5toIlYorRKJX-2_3_la28_olympics_setup.mp4"
+  ],
+  [
+   "V005",
+   "video",
+   "archive",
+   "V005",
+   "Backstage test to presenter reveal with promotional titles",
+   "est/drive-library/videos-unreviewed/1Qy2WyJKY7Wurou13IqJwIJYnnmR_nmqY-2_5ft_equifax_gemini_st-louis-event.mp4"
+  ],
+  [
+   "V013",
+   "video",
+   "archive",
+   "V013",
+   "Wide dim audience view of stage sphere reveal",
+   "est/drive-library/videos-unreviewed/1-aeQcaRbNq5q9AnFHHqo68zLjzeTuYZb-equifax-general-session-announcing-.mov"
+  ]
+ ]
+}

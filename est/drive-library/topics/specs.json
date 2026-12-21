@@ -1,0 +1,46 @@
+{
+ "topic": "Size comparison research only, verify approved spec PDF",
+ "rules": "Visual shortlist only. Review selected source, rights, crop and any audio before use. Never infer client, specifications or outdoor availability. Rotate scene groups. Skip duplicates. Check concept-usage.json including historical gaps, never reuse a concept or its variants. Two oversized videos excluded.",
+ "columns": [
+  "id",
+  "placement",
+  "class",
+  "scene_group",
+  "scene",
+  "path"
+ ],
+ "items": [
+  [
+   "I007",
+   "hold",
+   "reference",
+   "I007",
+   "Three sizes graphic",
+   "est/drive-library/unclassified/1VzG4EHgckENfeZIAm8eAUxqUAcPmeGqW-1.png"
+  ],
+  [
+   "I008",
+   "hold",
+   "reference",
+   "I008",
+   "Four foot spec card",
+   "est/drive-library/unclassified/1DIabwhF_pybLKV21l0494-eqbTjAxeRW-2.png"
+  ],
+  [
+   "I009",
+   "hold",
+   "reference",
+   "I009",
+   "Five foot spec card",
+   "est/drive-library/unclassified/1-6fDm4kINy_JqBhj7O_iur7PfVzyckRG-3.png"
+  ],
+  [
+   "I010",
+   "hold",
+   "reference",
+   "I010",
+   "Nine foot spec card",
+   "est/drive-library/unclassified/1H-1k266aAdK_1C32roM9FSCaKb_f8S6u-4.png"
+  ]
+ ]
+}

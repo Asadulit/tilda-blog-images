@@ -1,0 +1,126 @@
+{
+ "topic": "Holiday gala staging and coordinated LED walls",
+ "rules": "Visual shortlist only. Review selected source, rights, crop and any audio before use. Never infer client, specifications or outdoor availability. Rotate scene groups. Skip duplicates. Check concept-usage.json including historical gaps, never reuse a concept or its variants. Two oversized videos excluded.",
+ "columns": [
+  "id",
+  "placement",
+  "class",
+  "scene_group",
+  "scene",
+  "path"
+ ],
+ "items": [
+  [
+   "I002",
+   "body",
+   "archive",
+   "I002",
+   "Dark club with red stage graphics and twin spheres",
+   "est/drive-library/past-events/1Hc_OKdDNJ76N3yUfVBm1Mz8qTlrZ4Hmu-liv_nightclub_christmas-party_1.jpg"
+  ],
+  [
+   "I022",
+   "hero/body",
+   "archive",
+   "I022",
+   "Twin spheres below red holiday LED wall",
+   "est/drive-library/real-sphere-photos/1hC9k6l43WRhAZqHe45fet6y-HoMvJPS1-20251211_161406-2-.jpg"
+  ],
+  [
+   "I023",
+   "hero/body",
+   "archive",
+   "I023",
+   "Balcony angle on holiday stage and twin spheres",
+   "est/drive-library/real-sphere-photos/1hRCgjMHAaVz9vVv__NRuD8pmFgJoI4Xk-20251211_184707-2-.jpg"
+  ],
+  [
+   "I039",
+   "hold",
+   "uncertain",
+   "I039",
+   "Gala guests and blue sphere",
+   "est/drive-library/holiday-unverified/13TeFVxzcRuIXAQZUHOs33oH819bB2v2V-cosmic-gala-with-alien-themed-photo-booth.png"
+  ],
+  [
+   "I040",
+   "hold",
+   "ad",
+   "I040",
+   "Winter sphere and wall campaign graphic",
+   "est/drive-library/holiday-unverified/1HVYV9vK04xuLWcza7SWUjoLv92_X89ls-photo_2026-10-29-06.36.57.jpeg"
+  ],
+  [
+   "I041",
+   "hold",
+   "ad",
+   "I041",
+   "Snow globe campaign",
+   "est/drive-library/holiday-unverified/1jpiTwNsRRuO-9JByKDs7KjOUo9LVNzI1-photo_2026-10-29-06.37.04.jpeg"
+  ],
+  [
+   "I042",
+   "hold",
+   "ad",
+   "I042",
+   "Holiday selfie and red sphere ad",
+   "est/drive-library/holiday-unverified/1OYFGRjjes5potzM0wcsHCsEGvgZpi1La-photo_2026-10-29-06.36.59.jpeg"
+  ],
+  [
+   "I043",
+   "hold",
+   "ad",
+   "I043",
+   "Portrait sphere photo station ad",
+   "est/drive-library/holiday-unverified/1F2Dig0Pw8p-4ooiVJfsvkzr8X96aT7_8-photo_2026-10-29-06.36.54.jpeg"
+  ],
+  [
+   "I044",
+   "hold",
+   "ad",
+   "I044",
+   "Blue year recap columns ad",
+   "est/drive-library/holiday-unverified/15ylevchuOPrHkftaVeG9yhDfzool4T8r-photo_2026-10-29-06.36.52.jpeg"
+  ],
+  [
+   "I045",
+   "hold",
+   "ad",
+   "I045",
+   "Photo booth with snowflake backdrop ad",
+   "est/drive-library/holiday-unverified/1tUBc4naEim3LNRW48vGcTu06hIJVir-t-photo_2026-10-29-06.36.55.jpeg"
+  ],
+  [
+   "I046",
+   "hold",
+   "ad",
+   "I046",
+   "Winter scene panoramic wall ad",
+   "est/drive-library/holiday-unverified/1_a21Rr52qKBWIH1hMO633aTFAPABR34l-photo_2026-10-29-06.36.49.jpeg"
+  ],
+  [
+   "V009",
+   "video",
+   "archive",
+   "V009",
+   "Twin red spheres and matching holiday backdrop",
+   "est/drive-library/videos-unreviewed/1c3RMzjEmakc39c53FdwnTS8MRU8ExWxO-liv_nightclub_christmas-party.mp4"
+  ],
+  [
+   "V015",
+   "video",
+   "archive",
+   "V009",
+   "Balcony pan from sphere stage across club crowd",
+   "est/drive-library/videos-unreviewed/1aexxeqW2fJWmjpFnRqXm0RMvZhVkBkfN-fontainebleau_liv_christmas-party3.mp4"
+  ],
+  [
+   "V017",
+   "video",
+   "archive",
+   "V009",
+   "Front view of twin spheres under red holiday wall",
+   "est/drive-library/videos-unreviewed/13BUPR3bZCz3RjGuZ_M0WAosD-iJRZVh1-fontainebleau_liv_christmas-party2.mp4"
+  ]
+ ]
+}

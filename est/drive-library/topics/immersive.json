@@ -1,0 +1,70 @@
+{
+ "topic": "Immersive staging and multi-surface visual design",
+ "rules": "Visual shortlist only. Review selected source, rights, crop and any audio before use. Never infer client, specifications or outdoor availability. Rotate scene groups. Skip duplicates. Check concept-usage.json including historical gaps, never reuse a concept or its variants. Two oversized videos excluded.",
+ "columns": [
+  "id",
+  "placement",
+  "class",
+  "scene_group",
+  "scene",
+  "path"
+ ],
+ "items": [
+  [
+   "I051",
+   "hero/body",
+   "concept",
+   "I051",
+   "Paired overhead spheres and panoramic wave wall",
+   "est/drive-library/concept-library/1CgNji3_EsxpqzSdm7lm5yx9u15UhCuEe-image-7232540.jpg"
+  ],
+  [
+   "I058",
+   "body",
+   "concept",
+   "I058",
+   "Sphere atop patterned column",
+   "est/drive-library/concept-library/1h2rnY3bWvOEGzcIx0VeAqfuCcRxohF69-rectangle-2340.jpg"
+  ],
+  [
+   "I059",
+   "body",
+   "concept",
+   "I059",
+   "Visitor beside luminous display column",
+   "est/drive-library/concept-library/1gkqcP2XgACfKorq_CeplD7T_Z-hN9ugs-rectangle-21240.jpg"
+  ],
+  [
+   "I067",
+   "body",
+   "concept",
+   "I067",
+   "Elevated sphere framed by overhead ribbon screen",
+   "est/drive-library/concept-library/1oUozUCE31WyjIgsm1IkzNuwmFW9YtSNZ-image-7202.jpg"
+  ],
+  [
+   "I071",
+   "hero/body",
+   "concept",
+   "I071",
+   "Sphere and wraparound screens in dark gallery",
+   "est/drive-library/concept-library/1tb-c-26PZKtFawRZ_QMow8pO_OHDy6ab-image-643.jpg"
+  ],
+  [
+   "I072",
+   "body",
+   "concept",
+   "I072",
+   "Aerial stadium spectacle",
+   "est/drive-library/concept-library/1q9lsb6n5wKPSoqCTI1hXuUJTHsrZeOVb-image-644.jpg"
+  ],
+  [
+   "V023",
+   "video",
+   "supplier",
+   "V023",
+   "Suspended blue globe transitions to abstract graphics",
+   "est/drive-library/videos-unreviewed/1QCNB0BDB5OTZh5C-yBJ5qJhoZ5q7Dt4B-hanging_sphere.mp4"
+  ]
+ ]
+}
