@@ -41,6 +41,42 @@
       "date_pacific": "2026-12-29",
       "status": "scheduled",
       "tilda_cdn_url": "https://static.tildacdn.com/tila3462-6630-4435-b232-636161653532/body2.webp"
+    },
+    {
+      "article_slug": "cinemacon-2027-private-screening-room-av",
+      "article_title": "CinemaCon 2027 Breakout Room AV Rental: What Should a Private Distributor Screening Room Include?",
+      "role": "hero",
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/cinemacon-2027-private-screening-room-av/hero.webp",
+      "filename": "hero.webp",
+      "sha256": "ed869c319ffd33438267b0ffdd88cf8948278b7e405ebade381ab29d230a6d77",
+      "source_sha256": "600c0b308fc0a981cd41163aa83d2d55de817c698a5e7dc2b43c6de728545f10",
+      "source": "New concept rendering generated 2026-12-26; official EST logo composited locally; no film footage",
+      "date_pacific": "2026-12-30",
+      "status": "scheduled"
+    },
+    {
+      "article_slug": "cinemacon-2027-private-screening-room-av",
+      "article_title": "CinemaCon 2027 Breakout Room AV Rental: What Should a Private Distributor Screening Room Include?",
+      "role": "body1",
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/cinemacon-2027-private-screening-room-av/body1.webp",
+      "filename": "body1.webp",
+      "sha256": "1137b53c63e72c678fd244162d31d903784a669a1441e17e5178ddc6b582c654",
+      "source_sha256": "056796021ab29d482b22358f7e618d3a50f3ec1e4c5cba3842955d232683f487",
+      "source": "New concept rendering generated 2026-12-26; official EST logo composited locally; no film footage",
+      "date_pacific": "2026-12-30",
+      "status": "scheduled"
+    },
+    {
+      "article_slug": "cinemacon-2027-private-screening-room-av",
+      "article_title": "CinemaCon 2027 Breakout Room AV Rental: What Should a Private Distributor Screening Room Include?",
+      "role": "body2",
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/cinemacon-2027-private-screening-room-av/body2.webp",
+      "filename": "body2.webp",
+      "sha256": "ea70f03c76e3a1db1cfe7ca1a10e426c60cc97a3084534341c32ee85277e790a",
+      "source_sha256": "fab4f2d230793247a5138786abb6d71724dd1d072e42717bbba46e6c74fd3a5c",
+      "source": "New concept rendering generated 2026-12-26; official EST logo composited locally; no film footage",
+      "date_pacific": "2026-12-30",
+      "status": "scheduled"
     }
   ]
 }
