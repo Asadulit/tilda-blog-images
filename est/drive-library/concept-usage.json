@@ -13,7 +13,8 @@
       "source_sha256": "31904027327c07730db97f1410b2ba54b0578dcdb973d55dade4e92422aa558a",
       "source": "New concept rendering generated 2026-12-26; official EST logo composited locally",
       "date_pacific": "2026-12-29",
-      "status": "scheduled"
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila3566-3163-4130-a666-353663346261/hero.webp"
     },
     {
       "article_slug": "hd-expo-2027-hotel-finishes",
@@ -25,7 +26,8 @@
       "source_sha256": "3a52ccb9f88ffcb69b56a5b7f25d8477905cdfdafae59fccbc7047a3d90be6b9",
       "source": "New concept rendering generated 2026-12-26; official EST logo composited locally",
       "date_pacific": "2026-12-29",
-      "status": "scheduled"
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila3133-3531-4632-b161-346661303438/body1.webp"
     },
     {
       "article_slug": "hd-expo-2027-hotel-finishes",
@@ -37,7 +39,8 @@
       "source_sha256": "bcb68ce5651302b8af597d1ff97ead050b8fb42fdc9ac93e775a0853d75963e9",
       "source": "New concept rendering generated 2026-12-26; official EST logo composited locally",
       "date_pacific": "2026-12-29",
-      "status": "scheduled"
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila3462-6630-4435-b232-636161653532/body2.webp"
     }
   ]
 }
