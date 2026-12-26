@@ -52,7 +52,8 @@
       "source_sha256": "600c0b308fc0a981cd41163aa83d2d55de817c698a5e7dc2b43c6de728545f10",
       "source": "New concept rendering generated 2026-12-26; official EST logo composited locally; no film footage",
       "date_pacific": "2026-12-30",
-      "status": "scheduled"
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila3066-3433-4461-b539-353730366533/hero.webp"
     },
     {
       "article_slug": "cinemacon-2027-private-screening-room-av",
@@ -64,7 +65,8 @@
       "source_sha256": "056796021ab29d482b22358f7e618d3a50f3ec1e4c5cba3842955d232683f487",
       "source": "New concept rendering generated 2026-12-26; official EST logo composited locally; no film footage",
       "date_pacific": "2026-12-30",
-      "status": "scheduled"
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila6161-6235-4331-b466-326634336430/body1.webp"
     },
     {
       "article_slug": "cinemacon-2027-private-screening-room-av",
@@ -76,7 +78,8 @@
       "source_sha256": "fab4f2d230793247a5138786abb6d71724dd1d072e42717bbba46e6c74fd3a5c",
       "source": "New concept rendering generated 2026-12-26; official EST logo composited locally; no film footage",
       "date_pacific": "2026-12-30",
-      "status": "scheduled"
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila3733-3732-4535-b762-613364373037/body2.webp"
     }
   ]
 }
