@@ -2,5 +2,42 @@
   "version": 1,
   "historical_usage_complete": false,
   "note": "Historical article and scheduled-post visual audit is incomplete. Do not assume catalog concepts are unused; generate a new distinct concept until reconciled.",
-  "uses": []
+  "uses": [
+    {
+      "article_slug": "hd-expo-2027-hotel-finishes",
+      "article_title": "HD Expo + Conference 2027 LED Wall Rental: How to Compare Hotel Room Finishes Under Exhibit Lighting",
+      "role": "hero",
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/hd-expo-2027-hotel-finishes/hero.webp",
+      "filename": "hero.webp",
+      "sha256": "37b18d636b16aac5d9fd0e4eec45366459b4a2300ecd64e3aa7ab10cfa20901f",
+      "source_sha256": "31904027327c07730db97f1410b2ba54b0578dcdb973d55dade4e92422aa558a",
+      "source": "New concept rendering generated 2026-12-26; official EST logo composited locally",
+      "date_pacific": "2026-12-29",
+      "status": "scheduled"
+    },
+    {
+      "article_slug": "hd-expo-2027-hotel-finishes",
+      "article_title": "HD Expo + Conference 2027 LED Wall Rental: How to Compare Hotel Room Finishes Under Exhibit Lighting",
+      "role": "body1",
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/hd-expo-2027-hotel-finishes/body1.webp",
+      "filename": "body1.webp",
+      "sha256": "3176c920495a9d8cdfc164c13864a8d4d12ece4e993931f8eb9dd1e5f6709985",
+      "source_sha256": "3a52ccb9f88ffcb69b56a5b7f25d8477905cdfdafae59fccbc7047a3d90be6b9",
+      "source": "New concept rendering generated 2026-12-26; official EST logo composited locally",
+      "date_pacific": "2026-12-29",
+      "status": "scheduled"
+    },
+    {
+      "article_slug": "hd-expo-2027-hotel-finishes",
+      "article_title": "HD Expo + Conference 2027 LED Wall Rental: How to Compare Hotel Room Finishes Under Exhibit Lighting",
+      "role": "body2",
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/hd-expo-2027-hotel-finishes/body2.webp",
+      "filename": "body2.webp",
+      "sha256": "0a9708d1159e5f59125c987709bf3c18aeda2450e6977dff45bc5291a3b47601",
+      "source_sha256": "bcb68ce5651302b8af597d1ff97ead050b8fb42fdc9ac93e775a0853d75963e9",
+      "source": "New concept rendering generated 2026-12-26; official EST logo composited locally",
+      "date_pacific": "2026-12-29",
+      "status": "scheduled"
+    }
+  ]
 }
