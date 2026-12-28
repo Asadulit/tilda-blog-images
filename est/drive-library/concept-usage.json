@@ -158,6 +158,45 @@
       "date_pacific": "2027-01-01",
       "status": "scheduled",
       "tilda_cdn_url": "https://static.tildacdn.com/tila6435-3537-4237-a230-316565396339/body2.webp"
+    },
+    {
+      "article_slug": "licensing-expo-2027-immersive-multiple-properties",
+      "article_title": "Licensing Expo 2027 Immersive Event Design: How to Introduce Multiple Properties Without Mixing Their Visuals",
+      "role": "hero",
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/licensing-expo-2027-immersive-multiple-properties/hero.webp",
+      "filename": "hero.webp",
+      "sha256": "4648dbb815bdef1b4fdd2e7e466023e6019c3739a6c83a3749b4bfbf5b64fdbb",
+      "source_sha256": "8c476e4923a444bc04a2dd4f824d7559460a9dec9928e483210393671d99e55c",
+      "source": "New concept rendering generated 2026-12-28 UTC; official logo composited locally; fictional scene",
+      "date_pacific": "2027-01-02",
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila6631-6464-4264-b566-303431666335/hero.webp"
+    },
+    {
+      "article_slug": "licensing-expo-2027-immersive-multiple-properties",
+      "article_title": "Licensing Expo 2027 Immersive Event Design: How to Introduce Multiple Properties Without Mixing Their Visuals",
+      "role": "body1",
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/licensing-expo-2027-immersive-multiple-properties/body1.webp",
+      "filename": "body1.webp",
+      "sha256": "a7d66fc2f9dd8e3310baa4fab76205f1258d981242c19626a0a537dcc36b96f7",
+      "source_sha256": "4561c356332e3d6eec78d9776e952ae3f36e55009ea58d0dd3d01b0dedb20819",
+      "source": "New concept rendering generated 2026-12-28 UTC; official logo composited locally; fictional scene",
+      "date_pacific": "2027-01-02",
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila3065-6664-4930-a161-626137616235/body1.webp"
+    },
+    {
+      "article_slug": "licensing-expo-2027-immersive-multiple-properties",
+      "article_title": "Licensing Expo 2027 Immersive Event Design: How to Introduce Multiple Properties Without Mixing Their Visuals",
+      "role": "body2",
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/licensing-expo-2027-immersive-multiple-properties/body2.webp",
+      "filename": "body2.webp",
+      "sha256": "f3108e0e89aff74184a5bff181d8ff78abff24fd1587a65d5a8724461d5ad159",
+      "source_sha256": "57575c0fa40a9bae6e309d59792c52eed2c53791476b9fc9cdeb99d742932bef",
+      "source": "New concept rendering generated 2026-12-28 UTC; official logo composited locally; fictional scene",
+      "date_pacific": "2027-01-02",
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila3037-6466-4632-b238-343864303063/body2.webp"
     }
   ]
 }
