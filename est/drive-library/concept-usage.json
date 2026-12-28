@@ -80,6 +80,45 @@
       "date_pacific": "2026-12-30",
       "status": "scheduled",
       "tilda_cdn_url": "https://static.tildacdn.com/tila3733-3732-4535-b762-613364373037/body2.webp"
+    },
+    {
+      "article_slug": "icsc-las-vegas-2027-led-wall-site-map",
+      "article_title": "ICSC LAS VEGAS 2027 LED Wall Rental: Can Brokers Read a Site Map Across Your Booth?",
+      "role": "hero",
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/icsc-las-vegas-2027-led-wall-site-map/hero.webp",
+      "filename": "hero.webp",
+      "sha256": "8ebe60d9cc4d40a765ad86e3a6c3c2042e6a63054f84c103a9e7a1f519455f85",
+      "source_sha256": "0a3abacd13995135d40865aa61a0ba5d182b86f3f6f08c177c969e2ff5df55bb",
+      "source": "New concept rendering generated 2026-12-28; official EST logo composited locally; fictional booth",
+      "date_pacific": "2026-12-31",
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila6232-3662-4431-a462-343333373765/hero.webp"
+    },
+    {
+      "article_slug": "icsc-las-vegas-2027-led-wall-site-map",
+      "article_title": "ICSC LAS VEGAS 2027 LED Wall Rental: Can Brokers Read a Site Map Across Your Booth?",
+      "role": "body1",
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/icsc-las-vegas-2027-led-wall-site-map/body1.webp",
+      "filename": "body1.webp",
+      "sha256": "6b07c9f33743da7a9a7e8ff6baa85ba81996d4e4abb0ef9cd0afcb4f2105cb5018a",
+      "source_sha256": "b9e7fa1f7bdd1edb57bb55d93a55a27f62c1d5f8a59747a912e41d9029cd0301",
+      "source": "New concept rendering generated 2026-12-28; official EST logo composited locally; fictional booth",
+      "date_pacific": "2026-12-31",
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila6165-6666-4734-a266-633561333638/body1.webp"
+    },
+    {
+      "article_slug": "icsc-las-vegas-2027-led-wall-site-map",
+      "article_title": "ICSC LAS VEGAS 2027 LED Wall Rental: Can Brokers Read a Site Map Across Your Booth?",
+      "role": "body2",
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/icsc-las-vegas-2027-led-wall-site-map/body2.webp",
+      "filename": "body2.webp",
+      "sha256": "02c8bd8f7b33a3851a5cee2100d5aa067efd6ae24f077bece55daf9ce79853b5",
+      "source_sha256": "4e4a7d236c03e3f7e990237cac867b0ef26ad4d1fa08994167764fc6cc03cc0f",
+      "source": "New concept rendering generated 2026-12-28; official EST logo composited locally; fictional booth",
+      "date_pacific": "2026-12-31",
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila3230-3065-4035-b862-663665616364/body2.webp"
     }
   ]
 }
