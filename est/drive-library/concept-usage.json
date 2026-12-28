@@ -119,6 +119,45 @@
       "date_pacific": "2026-12-31",
       "status": "scheduled",
       "tilda_cdn_url": "https://static.tildacdn.com/tila3230-3065-4035-b862-663665616364/body2.webp"
+    },
+    {
+      "article_slug": "cinemacon-2027-immersive-film-campaign-three-scenes",
+      "article_title": "CinemaCon 2027 Immersive Event Design: How to Reveal a Film Campaign in Three Timed Scenes",
+      "role": "hero",
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/cinemacon-2027-immersive-film-campaign-three-scenes/hero.webp",
+      "filename": "hero.webp",
+      "sha256": "1112208039ad9b3a3d133c12e471a86e04675b1ff660d8780586f5f351d474ef",
+      "source_sha256": "3a4de9fe10005f1a807d0c9e17a548a1c5734c622edb699ac7498bd82f93bfb6",
+      "source": "New concept rendering generated 2026-12-28 UTC; official logo composited locally; fictional scene",
+      "date_pacific": "2027-01-01",
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila3536-3661-4335-a339-646666386136/hero.webp"
+    },
+    {
+      "article_slug": "cinemacon-2027-immersive-film-campaign-three-scenes",
+      "article_title": "CinemaCon 2027 Immersive Event Design: How to Reveal a Film Campaign in Three Timed Scenes",
+      "role": "body1",
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/cinemacon-2027-immersive-film-campaign-three-scenes/body1.webp",
+      "filename": "body1.webp",
+      "sha256": "a6ccc9fdffdf29c2474bcafa18a7611f0780de8c5eae761753df7ba33a9ab37c",
+      "source_sha256": "7ef8d280b6411a8284c7328824bd2c7bacfe732b7ee1a992aea4d97fc2d4ef91",
+      "source": "New concept rendering generated 2026-12-28 UTC; official logo composited locally; fictional scene",
+      "date_pacific": "2027-01-01",
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila3830-6661-4364-a261-386133623465/body1.webp"
+    },
+    {
+      "article_slug": "cinemacon-2027-immersive-film-campaign-three-scenes",
+      "article_title": "CinemaCon 2027 Immersive Event Design: How to Reveal a Film Campaign in Three Timed Scenes",
+      "role": "body2",
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/cinemacon-2027-immersive-film-campaign-three-scenes/body2.webp",
+      "filename": "body2.webp",
+      "sha256": "91999ec2c4927a7afe4cf5d1e3ccc3ff6e48f20e704e37cb064ff1f924e01fdb",
+      "source_sha256": "cd078a5c59a4b6c151f63661a9eddb48c05cbd62a9e49ab37a67ca6397f0d613",
+      "source": "New concept rendering generated 2026-12-28 UTC; official logo composited locally; fictional scene",
+      "date_pacific": "2027-01-01",
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila6435-3537-4237-a230-316565396339/body2.webp"
     }
   ]
 }
