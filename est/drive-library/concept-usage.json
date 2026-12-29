@@ -308,6 +308,45 @@
       "date_pacific": "2027-01-01",
       "status": "scheduled",
       "tilda_cdn_url": "https://static.tildacdn.com/tila3339-3539-4038-b335-613836636163/wall.webp"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/bilingual-meeting-video-playback/hero.webp",
+      "filename": "hero.webp",
+      "article_slug": "bilingual-meeting-video-playback",
+      "article_title": "Bilingual Video Playback for Buyer Meetings and Live Demos",
+      "role": "hero",
+      "sha256": "1c290f33632535c42574b24ef056831c3bf3982b00fb494a71261aba58d9cb3e",
+      "source_sha256": "d38e946a337df7a13bdab1caad08ed232ca766949db640976bf71eefc42c389d",
+      "source": "New AI concept rendering on 2026-12-29 Pacific. Transparent official logo composited locally. Concept disclosed.",
+      "date_pacific": "2027-01-04",
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila3632-6439-4464-a165-363332326630/hero.webp"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/bilingual-meeting-video-playback/body1.webp",
+      "filename": "body1.webp",
+      "article_slug": "bilingual-meeting-video-playback",
+      "article_title": "Bilingual Video Playback for Buyer Meetings and Live Demos",
+      "role": "body1",
+      "sha256": "87495090f9be7d4b1ece8ee5d7a5606314ffa477dfe8ed5a0dd01cc09e0f0d30",
+      "source_sha256": "6443a015570536c8aab8d030d0ce057be6f094b7c528260389426aa8835f3a89",
+      "source": "New AI concept rendering on 2026-12-29 Pacific. Transparent official logo composited locally. Concept disclosed.",
+      "date_pacific": "2027-01-04",
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila6463-3939-4663-b437-333235333335/body1.webp"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/bilingual-meeting-video-playback/body2.webp",
+      "filename": "body2.webp",
+      "article_slug": "bilingual-meeting-video-playback",
+      "article_title": "Bilingual Video Playback for Buyer Meetings and Live Demos",
+      "role": "body2",
+      "sha256": "b883b9caaf07e7bbb87f52912f24bae262ff6b86394356e87ec2f8867912af00",
+      "source_sha256": "67b0264162291bad54f2e20834a862148c903f8700fdee098773d69d5a6e0edb",
+      "source": "New AI concept rendering on 2026-12-29 Pacific. Transparent official logo composited locally. Concept disclosed.",
+      "date_pacific": "2027-01-04",
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila3136-6263-4663-b735-323139323036/body2.webp"
     }
   ]
 }
