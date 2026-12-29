@@ -269,6 +269,45 @@
       "date_pacific": "2026-12-28",
       "status": "published",
       "tilda_cdn_url": "https://static.tildacdn.com/tila3061-6331-4236-b763-306461653536/2-3.webp"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/seamless-switcher-demo-laptops/swap.webp",
+      "filename": "swap.webp",
+      "article_slug": "seamless-switcher-demo-laptops",
+      "article_title": "Seamless Switchers for Live Laptop Changes at Trade Shows",
+      "role": "hero",
+      "sha256": "2e7b8ca6ce9f88205ec3434cff0cd1899a172c32eb084c68cb5894f006153988",
+      "source_sha256": "ec02a12c31b20d4bc7504b1c61596e8848c20001bbc72c84e581a9c08ee27db4",
+      "source": "New AI concept rendering on 2026-12-29 Pacific. Transparent official logo composited locally. Concept disclosed.",
+      "date_pacific": "2027-01-01",
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila3032-3432-4632-b963-626563356463/swap.webp"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/seamless-switcher-demo-laptops/desk.webp",
+      "filename": "desk.webp",
+      "article_slug": "seamless-switcher-demo-laptops",
+      "article_title": "Seamless Switchers for Live Laptop Changes at Trade Shows",
+      "role": "body1",
+      "sha256": "176a0ae6803ca1978661adbb41a85c2ce0c37a4dcac7552757c6b4139b2257d0",
+      "source_sha256": "47edfced1662cb3a11eac431c9bb68ad65352232fe6160e8053f1df525793243",
+      "source": "New AI concept rendering on 2026-12-29 Pacific. Transparent official logo composited locally. Concept disclosed.",
+      "date_pacific": "2027-01-01",
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila3637-3134-4863-b236-353631363366/desk.webp"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/seamless-switcher-demo-laptops/wall.webp",
+      "filename": "wall.webp",
+      "article_slug": "seamless-switcher-demo-laptops",
+      "article_title": "Seamless Switchers for Live Laptop Changes at Trade Shows",
+      "role": "body2",
+      "sha256": "30b060bbf618fb1d33775cf852207f84477dfcbaeacda74fc60b339efff2331a",
+      "source_sha256": "3074ea53ab37afa765283fa33edcb9d46795e2d388474c8bd7352b34e01010b4",
+      "source": "New AI concept rendering on 2026-12-29 Pacific. Transparent official logo composited locally. Concept disclosed.",
+      "date_pacific": "2027-01-01",
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila3339-3539-4038-b335-613836636163/wall.webp"
     }
   ]
 }
