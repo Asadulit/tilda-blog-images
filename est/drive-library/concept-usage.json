@@ -464,6 +464,45 @@
       "date_pacific": "2027-01-13",
       "status": "scheduled",
       "tilda_cdn_url": "https://static.tildacdn.com/tila3936-3763-4136-a233-623034643534/body2.webp"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/interactive-led-trigger-priority/hero.webp",
+      "filename": "hero.webp",
+      "article_slug": "interactive-led-trigger-priority",
+      "article_title": "Interactive LED Controls for Simultaneous Visitor Requests",
+      "role": "hero",
+      "sha256": "e7626eb8645704ca52bbc59d70e048fda915e78d57dff589b22550670229a27e",
+      "source_sha256": "df948e00920aadf540fac0488b48041c48c21e0561e1c6d5a2f8a2d5ea1f2185",
+      "source": "New AI concept rendering on 2026-12-30 Pacific. Transparent official logo composited locally. Concept disclosed.",
+      "date_pacific": "2027-01-16",
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila6337-3535-4234-b665-653862303733/hero.webp"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/interactive-led-trigger-priority/body1.webp",
+      "filename": "body1.webp",
+      "article_slug": "interactive-led-trigger-priority",
+      "article_title": "Interactive LED Controls for Simultaneous Visitor Requests",
+      "role": "body1",
+      "sha256": "654f8c41c611ee9b69905cb22c0a4827134cba2ee6d82267a55331100b51109c",
+      "source_sha256": "fc4c5dda951079f2c38bf654dc5d943588cf5fbdb3e74cc78bc990ac90a3eb01",
+      "source": "New AI concept rendering on 2026-12-30 Pacific. Transparent official logo composited locally. Concept disclosed.",
+      "date_pacific": "2027-01-16",
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila3632-6536-4463-a165-626663366133/body1.webp"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/interactive-led-trigger-priority/body2.webp",
+      "filename": "body2.webp",
+      "article_slug": "interactive-led-trigger-priority",
+      "article_title": "Interactive LED Controls for Simultaneous Visitor Requests",
+      "role": "body2",
+      "sha256": "8f8d7ff806bcd9221158824fdaa1c1be36f63bcbc252b92752d13bce9aeb5b21",
+      "source_sha256": "0b393d06132a18385223e001cfe34994bd85165b40687737d759d8807e214d2d",
+      "source": "New AI concept rendering on 2026-12-30 Pacific. Transparent official logo composited locally. Concept disclosed.",
+      "date_pacific": "2027-01-16",
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila6166-6536-4936-b664-363632653332/body2.webp"
     }
   ]
 }
