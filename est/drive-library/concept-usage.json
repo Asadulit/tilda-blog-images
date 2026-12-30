@@ -425,6 +425,45 @@
       "date_pacific": "2027-01-10",
       "status": "scheduled",
       "tilda_cdn_url": "https://static.tildacdn.com/tila3636-6633-4363-b162-366164316236/body2.webp"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/offline-trade-show-video/hero.webp",
+      "filename": "hero.webp",
+      "article_slug": "offline-trade-show-video",
+      "article_title": "Offline Video Playback for Trade Shows With Unreliable Wi-Fi",
+      "role": "hero",
+      "sha256": "ab6814e963cd8c65d18c94d0d7d9a28eab66798fef805dc90b8cad3f2687f1fc",
+      "source_sha256": "98cbe44c1dae3de2c38ec379d4032991929906649a7ad56aa4d889e3d8655af0",
+      "source": "New AI concept rendering on 2026-12-30 Pacific. Transparent official logo composited locally. Concept disclosed.",
+      "date_pacific": "2027-01-13",
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila6365-3161-4139-a632-633238386538/hero.webp"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/offline-trade-show-video/body1.webp",
+      "filename": "body1.webp",
+      "article_slug": "offline-trade-show-video",
+      "article_title": "Offline Video Playback for Trade Shows With Unreliable Wi-Fi",
+      "role": "body1",
+      "sha256": "c6ceb786d91f4a728aef63eeb03359be8abf9e6a8eb38dd9978dd3d0f91f4dc5",
+      "source_sha256": "086daad80acc0419f97e6d266d633986340b3c828e054c7a74d2928cbc9fe428",
+      "source": "New AI concept rendering on 2026-12-30 Pacific. Transparent official logo composited locally. Concept disclosed.",
+      "date_pacific": "2027-01-13",
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila3532-6265-4730-b631-303861633966/body1.webp"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/offline-trade-show-video/body2.webp",
+      "filename": "body2.webp",
+      "article_slug": "offline-trade-show-video",
+      "article_title": "Offline Video Playback for Trade Shows With Unreliable Wi-Fi",
+      "role": "body2",
+      "sha256": "af0524726d1b3de3b14343cfb5a073d3c8a923d893b4fe123a7c27e5afb4bf51",
+      "source_sha256": "a00c08dd912977ce2f9f3a191d32ddc66407f8222f8724b22e1614603497ebf3",
+      "source": "New AI concept rendering on 2026-12-30 Pacific. Transparent official logo composited locally. Concept disclosed.",
+      "date_pacific": "2027-01-13",
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila3936-3763-4136-a233-623034643534/body2.webp"
     }
   ]
 }
