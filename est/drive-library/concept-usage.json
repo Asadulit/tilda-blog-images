@@ -386,6 +386,45 @@
       "date_pacific": "2027-01-07",
       "status": "scheduled",
       "tilda_cdn_url": "https://static.tildacdn.com/tila6336-6234-4933-b731-653133643836/body2.webp"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/speaker-ready-room-slide-delivery/hero.webp",
+      "filename": "hero.webp",
+      "article_slug": "speaker-ready-room-slide-delivery",
+      "article_title": "Speaker Ready Room AV Setup and Slide Delivery Checklist",
+      "role": "hero",
+      "sha256": "f2845e7e355f0d96184203e5c4189d66d65de5ae66b6424cbd76e24cef797468",
+      "source_sha256": "626e35b7c72fbd2b279ab6054f1b92f196c00904d9c95afba36b9f8ba10d894e",
+      "source": "New AI concept rendering on 2026-12-29 Pacific. Transparent official logo composited locally. Concept disclosed.",
+      "date_pacific": "2027-01-10",
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila3536-3261-4536-a436-373332326530/hero.webp"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/speaker-ready-room-slide-delivery/body1.webp",
+      "filename": "body1.webp",
+      "article_slug": "speaker-ready-room-slide-delivery",
+      "article_title": "Speaker Ready Room AV Setup and Slide Delivery Checklist",
+      "role": "body1",
+      "sha256": "59ec889e120ecc3eddcbb9de654cfa55f65159eef573539b47c97f6c40d4ed94",
+      "source_sha256": "61f89aa7b274202e650a2dead6d61e282a97e2cd7e75dbe561083c9e3f240080",
+      "source": "New AI concept rendering on 2026-12-29 Pacific. Transparent official logo composited locally. Concept disclosed.",
+      "date_pacific": "2027-01-10",
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila3234-3735-4063-a261-393634363464/body1.webp"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/speaker-ready-room-slide-delivery/body2.webp",
+      "filename": "body2.webp",
+      "article_slug": "speaker-ready-room-slide-delivery",
+      "article_title": "Speaker Ready Room AV Setup and Slide Delivery Checklist",
+      "role": "body2",
+      "sha256": "b8ff8373efebdf5bbe2fb2f3e80ff1b95c6acd2738d4c698bb20da83ea6fb987",
+      "source_sha256": "1d70345a17fae7e0536125645ff08bf473cd984b5970b2304fedba55ecf8eb01",
+      "source": "New AI concept rendering on 2026-12-29 Pacific. Transparent official logo composited locally. Concept disclosed.",
+      "date_pacific": "2027-01-10",
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila3636-6633-4363-b162-366164316236/body2.webp"
     }
   ]
 }
