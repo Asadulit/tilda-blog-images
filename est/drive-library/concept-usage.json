@@ -347,6 +347,45 @@
       "date_pacific": "2027-01-04",
       "status": "scheduled",
       "tilda_cdn_url": "https://static.tildacdn.com/tila3136-6263-4663-b735-323139323036/body2.webp"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/booth-video-loop-live-demo/hero.webp",
+      "filename": "hero.webp",
+      "article_slug": "booth-video-loop-live-demo",
+      "article_title": "Switching From a Booth Video Loop to a Live Product Demo",
+      "role": "hero",
+      "sha256": "1419f9f94d057b529c9e2e9c30ffd4db3d75fa3ba8f561f0c519f5d4187f2bcd",
+      "source_sha256": "2247a71dbd83d44bb0748f2779cd2bd0db510bd1e1c3c428aea7fe2f1a31377c",
+      "source": "New AI concept rendering on 2026-12-29 Pacific. Transparent official logo composited locally. Concept disclosed.",
+      "date_pacific": "2027-01-07",
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila3463-3062-4537-a363-316534616335/hero.webp"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/booth-video-loop-live-demo/body1.webp",
+      "filename": "body1.webp",
+      "article_slug": "booth-video-loop-live-demo",
+      "article_title": "Switching From a Booth Video Loop to a Live Product Demo",
+      "role": "body1",
+      "sha256": "cd974f61af9567e39e6e27f601898dbb3a3d7b4948a63bf434313604cdef036a",
+      "source_sha256": "a9b953d8ac686f16fd7d2b0a7e86f2a557bcff971e1f0ebbfddbcd57fac3366f",
+      "source": "New AI concept rendering on 2026-12-29 Pacific. Transparent official logo composited locally. Concept disclosed.",
+      "date_pacific": "2027-01-07",
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila6537-3161-4166-a632-636431303238/body1.webp"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/booth-video-loop-live-demo/body2.webp",
+      "filename": "body2.webp",
+      "article_slug": "booth-video-loop-live-demo",
+      "article_title": "Switching From a Booth Video Loop to a Live Product Demo",
+      "role": "body2",
+      "sha256": "d8bbb1f55bb0a66139c8d7fc0310d1a5de8755f83aaeb055ce9f512ae7744c81",
+      "source_sha256": "6e8e2997b4f9883c4aadfbfa28dd1204d093fbccb408c8dc384eadc47a3524f2",
+      "source": "New AI concept rendering on 2026-12-29 Pacific. Transparent official logo composited locally. Concept disclosed.",
+      "date_pacific": "2027-01-07",
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila6336-6234-4933-b731-653133643836/body2.webp"
     }
   ]
 }
