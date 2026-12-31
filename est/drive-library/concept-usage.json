@@ -503,6 +503,45 @@
       "date_pacific": "2027-01-16",
       "status": "scheduled",
       "tilda_cdn_url": "https://static.tildacdn.com/tila6166-6536-4936-b664-363632653332/body2.webp"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/led-wall-pixel-map-dashboards/hero.webp",
+      "filename": "hero.webp",
+      "article_slug": "led-wall-pixel-map-dashboards",
+      "article_title": "LED Wall Pixel Maps for Dashboards and Wide Video Content",
+      "role": "hero",
+      "sha256": "b8f13e8c59f0dfd09af87cf5c9a4a96d778d3e1e83c21433148db8cf0a38757e",
+      "source_sha256": "723756d500e01db1f1a8912b36c3380d89183f6675de72f7a64f1e295620eeb4",
+      "source": "New AI concept rendering on 2026-12-31 Pacific. Transparent official logo composited locally. Concept disclosed.",
+      "date_pacific": "2027-01-19",
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila6436-3266-4332-b739-333763316263/hero.webp"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/led-wall-pixel-map-dashboards/body1.webp",
+      "filename": "body1.webp",
+      "article_slug": "led-wall-pixel-map-dashboards",
+      "article_title": "LED Wall Pixel Maps for Dashboards and Wide Video Content",
+      "role": "body1",
+      "sha256": "e12b5982650194d0ddc3abe31a7eeb49876c19160a98f17398a285784c4040ae",
+      "source_sha256": "98409f40b0adba2309273825a41f341125767cc1966e95232879202b0838e9bc",
+      "source": "New AI concept rendering on 2026-12-31 Pacific. Transparent official logo composited locally. Concept disclosed.",
+      "date_pacific": "2027-01-19",
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila3263-6334-4231-a662-346639396365/body1.webp"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/led-wall-pixel-map-dashboards/body2.webp",
+      "filename": "body2.webp",
+      "article_slug": "led-wall-pixel-map-dashboards",
+      "article_title": "LED Wall Pixel Maps for Dashboards and Wide Video Content",
+      "role": "body2",
+      "sha256": "6e5b8ad9e2e71a38e8aa2a922898b32cce2e32e7ec78cda57cafcc33fb5afa76",
+      "source_sha256": "adb7314d92a3f207f2669cc1fbf7330409cd47cb17ec8c66274170e4086253a3",
+      "source": "New AI concept rendering on 2026-12-31 Pacific. Transparent official logo composited locally. Concept disclosed.",
+      "date_pacific": "2027-01-19",
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila6637-3532-4431-a535-393730313563/body2.webp"
     }
   ]
 }
