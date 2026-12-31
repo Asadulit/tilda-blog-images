@@ -542,6 +542,45 @@
       "date_pacific": "2027-01-19",
       "status": "scheduled",
       "tilda_cdn_url": "https://static.tildacdn.com/tila6637-3532-4431-a535-393730313563/body2.webp"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/shared-booth-av-order/hero.webp",
+      "filename": "hero.webp",
+      "article_slug": "shared-booth-av-order",
+      "article_title": "Shared Booth AV Orders and Cost Splits for Two Exhibitors",
+      "role": "hero",
+      "sha256": "eeacac83cb476c919337ccd22e66426a3f02042a4bdcb8e2a80eccf954e8cff8",
+      "source_sha256": "1fb19b5080190ac088fff7f008440c72389971a56dd0df4bc7fa013f210b75be",
+      "source": "New AI concept rendering on 2026-12-31 Pacific. Transparent official logo composited locally. Concept disclosed.",
+      "date_pacific": "2027-01-22",
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila6630-6261-4130-b865-633537313332/hero.webp"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/shared-booth-av-order/body1.webp",
+      "filename": "body1.webp",
+      "article_slug": "shared-booth-av-order",
+      "article_title": "Shared Booth AV Orders and Cost Splits for Two Exhibitors",
+      "role": "body1",
+      "sha256": "8c0cc6a7dfd6e4f587e5e155fdb14154e3de4a263781c624bdf1d9a775144c59",
+      "source_sha256": "846d88c66fbf2a2f93dfdcb2e9acad8d5c01a9a26034ee50d1a6a53ce2fa804f",
+      "source": "New AI concept rendering on 2026-12-31 Pacific. Transparent official logo composited locally. Concept disclosed.",
+      "date_pacific": "2027-01-22",
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila3233-6262-4532-b830-346237316262/body1.webp"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Asadulit/tilda-blog-images/main/est/shared-booth-av-order/body2.webp",
+      "filename": "body2.webp",
+      "article_slug": "shared-booth-av-order",
+      "article_title": "Shared Booth AV Orders and Cost Splits for Two Exhibitors",
+      "role": "body2",
+      "sha256": "402a1efdbf9efb33f5a679530ae49694b926df777b06d965564c1593f2926bcc",
+      "source_sha256": "86ffba7a7dd64719bda86466629dbdfca11401471abccf1ee6612b75eaae72cd",
+      "source": "New AI concept rendering on 2026-12-31 Pacific. Transparent official logo composited locally. Concept disclosed.",
+      "date_pacific": "2027-01-22",
+      "status": "scheduled",
+      "tilda_cdn_url": "https://static.tildacdn.com/tila3364-3032-4132-a631-626636643765/body2.webp"
     }
   ]
 }
